@@ -89,7 +89,7 @@ export default function CartDrawer({ open, onClose }) {
 
                 <a
                   style={styles.primary}
-                  href={`https://wa.me/5491150518502?text=${encodeURIComponent(
+                  href={`https://wa.me/34633932163?text=${encodeURIComponent(
                     "Hola Rosart, quiero realizar este pedido:\n\n" +
                       items
                         .map((x) => `• ${x.name} x${x.qty} = $${Number(x.price || 0) * Number(x.qty || 0)}`)
