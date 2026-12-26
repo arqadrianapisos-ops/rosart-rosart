@@ -1,66 +1,321 @@
 [
   {
+    "id": 101,
+    "name": "Caja redonda de rosas rojas y bombones",
+    "category": "Rosas y bombones",
+    "image": "/img/catalogo/rosas-bombones.webp",
+    "gallery": [
+      "/img/catalogo/rosas-bombones.webp"
+    ],
+    "description": "Cuatro rosas de satén elaboradas a mano y siete bombones Ferrero Rocher, en una caja redonda roja con tapa. Un detalle para aniversarios, cumpleaños y ocasiones especiales.",
+    "review": "Confirmar diámetro, precio, opciones de color y envoltorio.",
+    "price": null
+  },
+  {
+    "id": 102,
+    "name": "Caja redonda pequeña de rosas y bombones",
+    "category": "Rosas y bombones",
+    "image": null,
+    "gallery": [],
+    "description": "Versión compacta de la caja de rosas y bombones, pensada para un regalo delicado y fácil de entregar.",
+    "review": "Preparar muestra: probar tres rosas y cuatro bombones; confirmar capacidad y precio.",
+    "price": null,
+    "status": "muestra"
+  },
+  {
+    "id": 103,
+    "name": "Rosa eterna en campana de cristal",
+    "category": "Rosas eternas",
+    "image": "/img/catalogo/campana-cristal.webp",
+    "gallery": [
+      "/img/catalogo/campana-cristal.webp",
+      "/img/catalogo/campana-detalle.webp"
+    ],
+    "description": "Rosa de satén marfil con hojas verdes, protegida por una campana de cristal con base de vidrio, lazo de yute y etiqueta Rosart. Un recuerdo decorativo que no necesita riego.",
+    "review": "Confirmar dimensiones, precio y presentación.",
+    "price": null
+  },
+  {
+    "id": 104,
+    "name": "Mini cúpula de rosa eterna con base de madera",
+    "category": "Rosas eternas",
+    "image": "/img/catalogo/cupula-madera.webp",
+    "gallery": [
+      "/img/catalogo/cupula-madera.webp"
+    ],
+    "description": "Rosa de satén marfil en una pequeña cúpula transparente, con base de madera, decoración vegetal y lazo de yute. Un detalle delicado para conservar cerca.",
+    "review": "Confirmar dimensiones (modelo mini) y precio de esta variante.",
+    "price": null,
+    "proposedPrice": 23
+  },
+  {
+    "id": 105,
+    "name": "Caja Brindis roja",
+    "category": "Celebraciones",
+    "image": "/img/catalogo/brindis-rojo.webp",
+    "gallery": [
+      "/img/catalogo/brindis-rojo.webp",
+      "/img/catalogo/brindis-rojo-detalle.webp"
+    ],
+    "description": "Caja roja con lazo dorado, una copa decorada, una botella pequeña de cava y bombones. Una composición para celebrar ocasiones especiales.",
+    "review": "Confirmar número de bombones, volumen de cava, personalización y precio.",
+    "price": null
+  },
+  {
+    "id": 106,
+    "name": "Caja Felicidades rosa",
+    "category": "Celebraciones",
+    "image": "/img/catalogo/brindis-rosa.webp",
+    "gallery": [
+      "/img/catalogo/brindis-rosa.webp",
+      "/img/catalogo/brindis-rosa-cerrada.webp"
+    ],
+    "description": "Caja rosa con lazo, copa personalizada, una botella pequeña de cava, bombones y tarjeta de felicitación con detalle floral.",
+    "review": "Confirmar número de bombones, volumen de cava y precio.",
+    "price": null
+  },
+  {
+    "id": 107,
+    "name": "Ambientador botánico rectangular",
+    "category": "Colección botánica",
+    "image": "/img/catalogo/botanico-rectangular.webp",
+    "gallery": [
+      "/img/catalogo/botanico-rectangular.webp",
+      "/img/catalogo/botanico-organza.webp"
+    ],
+    "description": "Pieza artesanal de cera perfumada con flores secas naturales en tonos marfil y beige, con cordón para colgar. Presentación individual en bolsita de organza.",
+    "review": "Confirmar medidas, fragancia, peso y precio.",
+    "price": null,
+    "care": "Para perfumar armarios, vestidores o cajones. No encender. Evitar el contacto directo con tejidos, la luz solar y las fuentes de calor."
+  },
+  {
+    "id": 108,
+    "name": "Ambientador botánico hexagonal",
+    "category": "Colección botánica",
+    "image": "/img/catalogo/botanico-hexagonal.webp",
+    "gallery": [
+      "/img/catalogo/botanico-hexagonal.webp"
+    ],
+    "description": "Pieza de cera perfumada en formato hexagonal, decorada con flores secas azules y violetas. Presentación individual en organza.",
+    "review": "Confirmar cordón, fragancia, peso y precio.",
+    "price": null,
+    "care": "Para perfumar armarios, vestidores o cajones. No encender. Evitar el contacto directo con tejidos, la luz solar y las fuentes de calor."
+  },
+  {
+    "id": 109,
+    "name": "Ambientador botánico circular",
+    "category": "Colección botánica",
+    "image": "/img/catalogo/botanico-circular.webp",
+    "gallery": [
+      "/img/catalogo/botanico-circular.webp"
+    ],
+    "description": "Ambientador de cera perfumada de forma circular, con composición de flores secas en tonos violetas. Un detalle para aromatizar pequeños espacios.",
+    "review": "Confirmar medidas, fragancia, cordón y precio.",
+    "price": null,
+    "care": "Para perfumar armarios, vestidores o cajones. No encender. Evitar el contacto directo con tejidos, la luz solar y las fuentes de calor."
+  },
+  {
+    "id": 110,
+    "name": "Ambientador botánico corona",
+    "category": "Colección botánica",
+    "image": "/img/catalogo/botanico-corona.webp",
+    "gallery": [
+      "/img/catalogo/botanico-corona.webp"
+    ],
+    "description": "Ambientador artesanal en forma de aro, decorado con pequeñas flores secas en tonos rosados y presentado en bolsita de organza.",
+    "review": "Confirmar resistencia del aro, fragancia, medidas y precio.",
+    "price": null,
+    "care": "Para perfumar armarios, vestidores o cajones. No encender. Evitar el contacto directo con tejidos, la luz solar y las fuentes de calor."
+  },
+  {
+    "id": 111,
+    "name": "Dúo de ambientadores botánicos en caja kraft",
+    "category": "Colección botánica",
+    "image": "/img/catalogo/duo-botanico.webp",
+    "gallery": [
+      "/img/catalogo/duo-botanico.webp"
+    ],
+    "description": "Dos ambientadores artesanales de cera perfumada con flores secas naturales, uno rectangular y otro en forma de estrella. Presentados individualmente en organza dentro de una caja kraft con papel rosa.",
+    "review": "Confirmar fragancia, posibilidad de elegir formas y precio del dúo.",
+    "price": null,
+    "care": "Para perfumar armarios, vestidores o cajones. No encender. Evitar el contacto directo con tejidos, la luz solar y las fuentes de calor."
+  },
+  {
+    "id": 112,
+    "name": "Ambientador botánico en estuche metálico",
+    "category": "Colección botánica",
+    "image": "/img/catalogo/botanico-metal.webp",
+    "gallery": [
+      "/img/catalogo/botanico-metal.webp",
+      "/img/catalogo/botanico-metal-cerrado.webp"
+    ],
+    "description": "Un ambientador artesanal de cera perfumada y flores secas, delicadamente envuelto en papel rosa y protegido por un estuche metálico plateado reutilizable. Presentación con sello Rosart y precinto lateral.",
+    "review": "Precio propuesto 7,90 €. Confirmar fragancia rosa mosqueta, peso, medidas y fotografía con etiqueta definitiva.",
+    "price": null,
+    "proposedPrice": 7.9,
+    "care": "Para perfumar armarios, vestidores o cajones. No encender. Evitar el contacto directo con tejidos, la luz solar y las fuentes de calor."
+  },
+  {
+    "id": 113,
+    "name": "Vela artesanal en lata metálica",
+    "category": "Colección botánica",
+    "image": "/img/catalogo/vela-metal.webp",
+    "gallery": [
+      "/img/catalogo/vela-metal.webp"
+    ],
+    "description": "Vela en lata redonda plateada con etiqueta Rosart. Un detalle para regalar por separado o combinar con el ambientador en la colección Bienestar.",
+    "review": "Confirmar cera, fragancia, peso, duración, instrucciones de seguridad y precio. Foto de muestra; falta foto abierta.",
+    "price": null
+  },
+  {
+    "id": 114,
+    "name": "Caja botánica con detalle en forma de rosa",
+    "category": "Bienestar",
+    "image": "/img/catalogo/duo-rosa.webp",
+    "gallery": [
+      "/img/catalogo/duo-rosa.webp"
+    ],
+    "description": "Pequeña caja kraft con una pieza de cera perfumada decorada con flores secas y un detalle rosa en forma floral.",
+    "review": "Confirmar si el detalle floral es jabón o vela, fragancia, contenido y precio.",
+    "price": null,
+    "status": "muestra"
+  },
+  {
+    "id": 115,
+    "name": "Caja Bienestar redonda",
+    "category": "Bienestar",
+    "image": "/img/catalogo/bienestar-redonda.webp",
+    "gallery": [
+      "/img/catalogo/bienestar-redonda.webp"
+    ],
+    "description": "Una selección de detalles aromáticos con ambientadores botánicos y vela en lata, presentada en una caja redonda con bolsitas de organza.",
+    "review": "Confirmar composición exacta, cantidades, presentación no navideña y precio.",
+    "price": null,
+    "status": "muestra"
+  },
+  {
+    "id": 116,
+    "name": "Caja Bienestar Premium",
+    "category": "Bienestar",
+    "image": null,
+    "gallery": [],
+    "description": "Propuesta de regalo con ambientador en estuche metálico, vela en lata y jabón, combinados en una caja de regalo.",
+    "review": "Preparar muestra. Confirmar complementos, tamaño, composición y precio.",
+    "price": null,
+    "status": "muestra"
+  },
+  {
+    "id": 117,
+    "name": "Rosa artesanal de Sant Jordi",
+    "category": "Sant Jordi",
+    "image": "/img/catalogo/sant-jordi-rosa.webp",
+    "gallery": [
+      "/img/catalogo/sant-jordi-rosa.webp"
+    ],
+    "description": "Rosa roja de satén hecha a mano, con hojas y presentación decorativa inspirada en los colores de la senyera.",
+    "review": "Confirmar largo, presentación y precio de campaña.",
+    "price": null,
+    "status": "temporada"
+  },
+  {
+    "id": 118,
+    "name": "Cajita rosa de Sant Jordi",
+    "category": "Sant Jordi",
+    "image": "/img/catalogo/sant-jordi-caja.webp",
+    "gallery": [
+      "/img/catalogo/sant-jordi-caja.webp"
+    ],
+    "description": "Pequeña caja redonda blanca decorada con una rosa de satén roja, cinta con los colores de la senyera y etiqueta Rosart de Sant Jordi.",
+    "review": "Confirmar contenido interior, tamaño y precio de campaña.",
+    "price": null,
+    "status": "temporada"
+  },
+  {
     "id": 1,
     "name": "Caja Cuadrada (rosas)",
-    "price": 25990,
     "image": "/img/cuadrado.webp",
-    "category": "cajas",
-    "description": "Caja cuadrada premium con 48 rosas eternas. Ideal para aniversarios."
+    "category": "Modelos anteriores",
+    "description": "Caja cuadrada premium con 48 rosas eternas. Ideal para aniversarios.",
+    "price": null,
+    "previousPrice": 25990,
+    "status": "anterior",
+    "review": "Ficha de la web anterior. Confirmar si se mantiene en España, materiales, fotografía y precio en euros."
   },
   {
     "id": 2,
     "name": "Caja Rosa Eterna",
-    "price": 19990,
     "image": "/img/exclusiva.webp",
-    "category": "cajas",
-    "description": "Caja minimalista redonda. Un detalle elegante y duradero."
+    "category": "Modelos anteriores",
+    "description": "Caja minimalista redonda. Un detalle elegante y duradero.",
+    "price": null,
+    "previousPrice": 19990,
+    "status": "anterior",
+    "review": "Ficha de la web anterior. Confirmar si se mantiene en España, materiales, fotografía y precio en euros."
   },
   {
     "id": 3,
     "name": "Bouquet Premium",
-    "price": 29990,
     "image": "/img/rosaseternas2.jpg",
-    "category": "ramos",
-    "description": "Bouquet premium con personalización (nombre, inicial o fecha)."
+    "category": "Modelos anteriores",
+    "description": "Bouquet premium con personalización (nombre, inicial o fecha).",
+    "price": null,
+    "previousPrice": 29990,
+    "status": "anterior",
+    "review": "Ficha de la web anterior. Confirmar si se mantiene en España, materiales, fotografía y precio en euros."
   },
   {
     "id": 4,
     "name": "Cuadro Floral",
-    "price": 32990,
     "image": "/img/blanco.jpg",
-    "category": "cuadros",
-    "description": "Cuadro floral artesanal con flores premium, totalmente personalizado."
+    "category": "Modelos anteriores",
+    "description": "Cuadro floral artesanal con flores premium, totalmente personalizado.",
+    "price": null,
+    "previousPrice": 32990,
+    "status": "anterior",
+    "review": "Ficha de la web anterior. Confirmar si se mantiene en España, materiales, fotografía y precio en euros."
   },
   {
     "id": 5,
     "name": "Inicial Floral Personalizada",
-    "price": 18990,
     "image": "/img/Acuarella1.jpg",
-    "category": "acuarelas",
-    "description": "Letra inicial en acuarela floral, ideal para regalos personalizados."
+    "category": "Modelos anteriores",
+    "description": "Letra inicial en acuarela floral, ideal para regalos personalizados.",
+    "price": null,
+    "previousPrice": 18990,
+    "status": "anterior",
+    "review": "Ficha de la web anterior. Confirmar si se mantiene en España, materiales, fotografía y precio en euros."
   },
   {
     "id": 6,
     "name": "Ramo con Ferrero",
-    "price": 27990,
     "image": "/img/ramorosas.jpg",
-    "category": "ramos",
-    "description": "Ramo de rosas con bombones Ferrero. Un regalo irresistible."
+    "category": "Modelos anteriores",
+    "description": "Ramo de rosas con bombones Ferrero. Un regalo irresistible.",
+    "price": null,
+    "previousPrice": 27990,
+    "status": "anterior",
+    "review": "Ficha de la web anterior. Confirmar si se mantiene en España, materiales, fotografía y precio en euros."
   },
   {
     "id": 7,
     "name": "Cuadro Floral Corazón",
-    "price": 34990,
     "image": "/img/cuadro.jpg",
-    "category": "cuadros",
-    "description": "Cuadro floral artesanal en forma de corazón. Diseño exclusivo."
+    "category": "Modelos anteriores",
+    "description": "Cuadro floral artesanal en forma de corazón. Diseño exclusivo.",
+    "price": null,
+    "previousPrice": 34990,
+    "status": "anterior",
+    "review": "Ficha de la web anterior. Confirmar si se mantiene en España, materiales, fotografía y precio en euros."
   },
   {
     "id": 8,
     "name": "Flores de Papel Decorativas",
-    "price": 14990,
     "image": "/img/florespapel1.jpg",
-    "category": "decoracion",
-    "description": "Flores de papel artesanales para decoración o regalos únicos."
+    "category": "Modelos anteriores",
+    "description": "Flores de papel artesanales para decoración o regalos únicos.",
+    "price": null,
+    "previousPrice": 14990,
+    "status": "anterior",
+    "review": "Ficha de la web anterior. Confirmar si se mantiene en España, materiales, fotografía y precio en euros."
   }
 ]
