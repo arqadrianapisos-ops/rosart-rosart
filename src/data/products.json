@@ -1,52 +1,79 @@
 [
   {
     "id": 101,
-    "name": "Caja redonda de rosas rojas y bombones",
+    "name": "Dulce Romance",
     "category": "Rosas y bombones",
     "image": "/img/catalogo/rosas-bombones.webp",
     "gallery": [
-      "/img/catalogo/rosas-bombones.webp"
+      "/img/catalogo/rosas-bombones.webp",
+      "/img/catalogo/udora-dulce-romance-udora.jpg"
     ],
-    "description": "Cuatro rosas de satén elaboradas a mano y siete bombones Ferrero Rocher, en una caja redonda roja con tapa. Un detalle para aniversarios, cumpleaños y ocasiones especiales.",
-    "review": "Confirmar diámetro, precio, opciones de color y envoltorio.",
-    "price": null
+    "description": "Caja redonda con tapa, cuatro rosas de satén elaboradas a mano y siete bombones Ferrero Rocher. Una composición romántica para cumpleaños, aniversarios o sorprender a alguien especial.",
+    "review": "Composición acordada: 4 rosas y 7 bombones. La ficha Udora tiene esa composición pero su descripción dice 3 y 5. Confirmar medidas, colores, precio propio, precio Udora y stock.",
+    "price": null,
+    "line": "Colección permanente",
+    "udora": {
+      "url": "https://udora.es/tasty-gifts/rosas-rojas-chocolates/",
+      "price": 45,
+      "discount": 43.65,
+      "dimensions": "13 × 8 cm (tamaño por confirmar)",
+      "checked": "2026-12-26"
+    }
   },
   {
     "id": 102,
-    "name": "Caja redonda pequeña de rosas y bombones",
+    "name": "Dulce Romance Mini",
     "category": "Rosas y bombones",
     "image": null,
     "gallery": [],
-    "description": "Versión compacta de la caja de rosas y bombones, pensada para un regalo delicado y fácil de entregar.",
-    "review": "Preparar muestra: probar tres rosas y cuatro bombones; confirmar capacidad y precio.",
+    "description": "Caja redonda pequeña con tapa, propuesta de tres rosas artesanales de satén y cinco bombones Ferrero Rocher. Un detalle romántico en formato compacto.",
+    "review": "Aprovechar únicamente el stock de cajas pequeñas. Confirmar que caben tres rosas y cinco bombones, medidas, cantidad exacta de cajas, foto y precio. Retirar al agotar existencias.",
     "price": null,
-    "status": "muestra"
+    "status": "muestra",
+    "line": "Edición limitada"
   },
   {
     "id": 103,
-    "name": "Rosa eterna en campana de cristal",
+    "name": "Rosa artesanal en cúpula de cristal – Souvenir",
     "category": "Rosas eternas",
     "image": "/img/catalogo/campana-cristal.webp",
     "gallery": [
       "/img/catalogo/campana-cristal.webp",
-      "/img/catalogo/campana-detalle.webp"
+      "/img/catalogo/campana-detalle.webp",
+      "/img/catalogo/udora-souvenir-cristal.jpg"
     ],
-    "description": "Rosa de satén marfil con hojas verdes, protegida por una campana de cristal con base de vidrio, lazo de yute y etiqueta Rosart. Un recuerdo decorativo que no necesita riego.",
-    "review": "Confirmar dimensiones, precio y presentación.",
-    "price": null
+    "description": "Rosa artesanal de tela en color marfil dentro de una cúpula de cristal con base transparente y lazo de cuerda natural. Un recuerdo duradero para bodas, bautizos, comuniones y otras celebraciones. Posibilidad de tarjeta o vinilo personalizados y otros colores bajo pedido.",
+    "review": "Confirmar medidas físicas, opciones de personalización, stock y precios por canal.",
+    "price": null,
+    "dimensions": "7 × 9 cm",
+    "udora": {
+      "url": "https://udora.es/flowers/rosa-artesanal-en-cupula-de-cr/",
+      "price": 17,
+      "discount": 16.49,
+      "dimensions": "7 × 9 cm",
+      "checked": "2026-12-26"
+    }
   },
   {
     "id": 104,
-    "name": "Mini cúpula de rosa eterna con base de madera",
+    "name": "Encanto Natural – Rosa en cúpula con base de madera",
     "category": "Rosas eternas",
     "image": "/img/catalogo/cupula-madera.webp",
     "gallery": [
-      "/img/catalogo/cupula-madera.webp"
+      "/img/catalogo/cupula-madera.webp",
+      "/img/catalogo/udora-encanto-natural.jpg"
     ],
-    "description": "Rosa de satén marfil en una pequeña cúpula transparente, con base de madera, decoración vegetal y lazo de yute. Un detalle delicado para conservar cerca.",
-    "review": "Confirmar dimensiones (modelo mini) y precio de esta variante.",
+    "description": "Rosa artesanal de tela en una cúpula de cristal sobre madera natural, con musgo, flores decorativas y lazo de cuerda. Un recuerdo para regalar o preparar por encargo para eventos. Posibilidad de elegir color y añadir una dedicatoria.",
+    "review": "Confirmar medidas y variantes, precio directo y Udora. La propuesta anterior de 23 € no está aprobada; revisar a qué modelo corresponde.",
     "price": null,
-    "proposedPrice": 23
+    "dimensions": "6 × 6 cm",
+    "udora": {
+      "url": "https://udora.es/decoration/rosa-artesanal-en-cupula--1086/",
+      "price": 16.5,
+      "discount": 16.01,
+      "dimensions": "6 × 6 cm",
+      "checked": "2026-12-26"
+    }
   },
   {
     "id": 105,
@@ -317,5 +344,105 @@
     "previousPrice": 14990,
     "status": "anterior",
     "review": "Ficha de la web anterior. Confirmar si se mantiene en España, materiales, fotografía y precio en euros."
+  },
+  {
+    "id": 119,
+    "name": "Solo Para Ti – Nueve rosas",
+    "category": "Rosas eternas",
+    "image": "/img/catalogo/udora-solo-para-ti.jpg",
+    "gallery": [
+      "/img/catalogo/udora-solo-para-ti.jpg"
+    ],
+    "description": "Caja cuadrada premium con nueve rosas textiles rojas hechas a mano. Puede adaptarse para presentar una joya aportada por el cliente. Personalización mediante vinilo con nombre, fecha o dedicatoria. Joyas no incluidas.",
+    "dimensions": "20 × 10 cm",
+    "udora": {
+      "url": "https://udora.es/flowers/solo-para-ti/",
+      "price": 50,
+      "discount": 48.5,
+      "dimensions": "20 × 10 cm",
+      "checked": "2026-12-26"
+    },
+    "review": "Confirmar medidas completas, colores, disponibilidad, personalización incluida y precio.",
+    "price": null
+  },
+  {
+    "id": 120,
+    "name": "Pasión Roja",
+    "category": "Rosas eternas",
+    "image": "/img/catalogo/udora-pasion-roja.jpg",
+    "gallery": [
+      "/img/catalogo/udora-pasion-roja.jpg"
+    ],
+    "description": "Ramo de rosas de satén artesanales en caja redonda, con follaje y detalles florales. La ficha de Udora ofrece tres tamaños: 12, 18 o 24 rosas, con personalización y colores bajo pedido.",
+    "dimensions": "Pequeño 13 × 18 cm; mediano 15 × 19 cm; grande 17 × 20 cm",
+    "udora": {
+      "url": "https://udora.es/flowers/ramo-de-rosas-artesanales-en-c/",
+      "price": 60,
+      "discount": 58.2,
+      "dimensions": "13 × 18 cm, tamaño pequeño",
+      "checked": "2026-12-26"
+    },
+    "review": "Confirmar qué tamaños mantener o producir por encargo, costes y precios por variante.",
+    "price": null
+  },
+  {
+    "id": 121,
+    "name": "Corazón conmemorativo para mascotas",
+    "category": "Recuerdos y joyería",
+    "image": "/img/catalogo/udora-corazon-mascotas.jpg",
+    "gallery": [
+      "/img/catalogo/udora-corazon-mascotas.jpg"
+    ],
+    "description": "Corazón revestido de satén con seis rosas textiles marfil, follaje y fotografía personalizada de la mascota. Posibilidad de elegir colores, añadir nombre, fechas o una dedicatoria.",
+    "dimensions": "20 × 20 cm",
+    "udora": {
+      "url": "https://udora.es/flowers/cruz-serena-blanca/",
+      "price": 24.5,
+      "discount": 23.77,
+      "dimensions": "20 × 20 cm",
+      "checked": "2026-12-26"
+    },
+    "review": "Confirmar disponibilidad de la base, personalización y precio; Udora muestra última unidad en la tienda.",
+    "price": null
+  },
+  {
+    "id": 122,
+    "name": "Caja sorpresa para joyas",
+    "category": "Recuerdos y joyería",
+    "image": "/img/catalogo/udora-caja-joyas.jpg",
+    "gallery": [
+      "/img/catalogo/udora-caja-joyas.jpg"
+    ],
+    "description": "Caja reutilizable con cajón deslizante para presentar una joya, decorada con una rosa artesanal y lazo. Opciones de color, vinilo y tarjeta personalizada. La joya no está incluida.",
+    "dimensions": "9 × 3 cm",
+    "udora": {
+      "url": "https://udora.es/celebration/caja-sorpresa-para-joyas-con-r/",
+      "price": 25,
+      "discount": 24.25,
+      "dimensions": "9 × 3 cm",
+      "checked": "2026-12-26"
+    },
+    "review": "Confirmar profundidad, existencias, opciones de personalización y precio.",
+    "price": null
+  },
+  {
+    "id": 123,
+    "name": "Rosa Encantada – Souvenir",
+    "category": "Rosas eternas",
+    "image": "/img/catalogo/udora-rosa-encantada.jpg",
+    "gallery": [
+      "/img/catalogo/udora-rosa-encantada.jpg"
+    ],
+    "description": "Mini cúpula con rosa de tela, base natural y musgo decorativo. Se puede valorar la opción de luz LED cálida y personalización con nombre y fecha sobre el cristal.",
+    "dimensions": "5 × 7 cm",
+    "udora": {
+      "url": "https://udora.es/flowers/rosa-encantada-edicion-souvern/",
+      "price": 20,
+      "discount": 19.4,
+      "dimensions": "5 × 7 cm",
+      "checked": "2026-12-26"
+    },
+    "review": "Confirmar si es una variante de Encanto Natural o un modelo distinto; Udora indica LED opcional en el título e incluido en la descripción. Revisar precio y disponibilidad.",
+    "price": null
   }
 ]

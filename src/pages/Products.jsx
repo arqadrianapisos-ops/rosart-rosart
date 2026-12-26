@@ -2,7 +2,7 @@ import { useState } from "react"
 import products from "../data/products.json"
 import ProductCard from "../components/ProductCard"
 import { useCart } from "../context/useCart.js"
-const groups=["Rosas y bombones","Rosas eternas","Celebraciones","Colección botánica","Bienestar","Sant Jordi","Modelos anteriores"]
+const groups=["Rosas y bombones","Rosas eternas","Celebraciones","Colección botánica","Bienestar","Recuerdos y joyería","Sant Jordi","Modelos anteriores"]
 export default function Products() {
   const { addToCart } = useCart()
   const [filter,setFilter]=useState("Todos")

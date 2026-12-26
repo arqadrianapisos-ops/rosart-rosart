@@ -11,6 +11,9 @@ export default function ProductCard({ product, onAdd }) {
       <div className="homeCard__body" style={{flex:1,display:"flex",flexDirection:"column",gap:10}}>
         <h3 className="homeCard__title">{product.name}</h3>
         <p className="homeCard__text">{product.description}</p>
+        {product.line && <p style={{fontWeight:600,fontSize:13,color:"#754f49"}}>{product.line}</p>}
+        {product.dimensions && <p style={{fontSize:13}}>Medidas: {product.dimensions}</p>}
+        {product.udora && <div style={{fontSize:13,background:"#f7f2ef",padding:10,borderRadius:6}}><a href={product.udora.url} target="_blank" rel="noopener noreferrer">Ficha de Udora</a><p style={{margin:"6px 0 0"}}>Referencia Udora (26/12/2026): {euros(product.udora.price)}{product.udora.discount!=null?" · con descuento "+euros(product.udora.discount):""}. Precio de esta web pendiente.</p></div>}
         {product.care && <p style={{fontSize:13,lineHeight:1.5,color:"#594a45"}}>{product.care}</p>}
         <p style={{fontWeight:600,marginTop:"auto"}}>{active?euros(product.price):product.proposedPrice!=null?euros(product.proposedPrice)+" · propuesta":product.status==="muestra"?"Muestra en preparación":"Precio por confirmar"}</p>
         {product.review && <details style={{fontSize:13,color:"#594a45",background:"#faf5f2",padding:10,borderRadius:6}}><summary style={{cursor:"pointer",fontWeight:600}}>Pendientes de revisión</summary><p>{product.review}</p></details>}
