@@ -1,5 +1,6 @@
 backend:
   name: github
+  auth_scope: public_repo
   repo: arqadrianapisos-ops/rosart-rosart
   branch: main
   site_domain: graceful-syrniki-21c830.netlify.app
