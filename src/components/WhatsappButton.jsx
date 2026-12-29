@@ -1,9 +1,11 @@
+import { whatsappUrl } from '../data/commerce.js'
+
 export default function WhatsappButton() {
   return (
     <a
-      href="https://wa.me/5491150518502"
+      href={whatsappUrl()}
       target="_blank"
-      rel="noreferrer"
+      rel="noopener noreferrer"
       className="whatsappBtn"
       aria-label="WhatsApp"
     >

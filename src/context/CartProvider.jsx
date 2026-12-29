@@ -1,105 +1,47 @@
 import { useCallback, useEffect, useMemo, useState } from "react"
 import { CartContext } from "./CartContext.jsx"
+import { findProduct } from "../data/catalogo.js"
+import { lineTotal } from "../data/commerce.js"
+
+const STORAGE_KEY = "rosart_cart_es_v1"
 
 export function CartProvider({ children }) {
   const [items, setItems] = useState(() => {
     try {
-      const saved = localStorage.getItem("rosart_cart")
-      return saved ? JSON.parse(saved) : []
-    } catch {
-      return []
-    }
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]")
+      if (!Array.isArray(saved)) return []
+      const quantities = new Map()
+      for (const item of saved) {
+        const product = findProduct(item?.id)
+        if (!product || !Number.isInteger(item.qty) || item.qty <= 0) continue
+        quantities.set(product.id, Math.min(product.stock, (quantities.get(product.id) || 0) + item.qty))
+      }
+      return [...quantities].filter(([,qty]) => qty > 0).map(([id,qty]) => ({...findProduct(id),qty}))
+    } catch { return [] }
   })
 
-  const getId = useCallback((obj) => (obj && (obj.id || obj._id || obj.name)) || "", [])
-  const getPrice = useCallback((obj) => Number((obj && (obj.price || obj.precio)) || 0), [])
-  const getQty = useCallback((obj) => Number((obj && obj.qty) || 0), [])
-
   useEffect(() => {
-    try {
-      localStorage.setItem("rosart_cart", JSON.stringify(items))
-    } catch {
-      // sin acción
-    }
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(items.map(({id,qty}) => ({id,qty})))) } catch { /* sin almacenamiento */ }
   }, [items])
 
-  const addToCart = useCallback(
-    (product) => {
-      setItems((prev) => {
-        const id = getId(product)
-        const idx = prev.findIndex((i) => getId(i) === id)
-
-        if (idx !== -1) {
-          return prev.map((i, index) =>
-            index === idx ? { ...i, qty: getQty(i) + 1 } : i
-          )
-        }
-
-        return prev.concat([{ ...product, id, price: getPrice(product), qty: 1 }])
-      })
-    },
-    [getId, getPrice, getQty]
-  )
-
-  const incrementQty = useCallback(
-    (id) => {
-      setItems((prev) =>
-        prev.map((i) => (getId(i) === id ? { ...i, qty: getQty(i) + 1 } : i))
-      )
-    },
-    [getId, getQty]
-  )
-
-  const decrementQty = useCallback(
-    (id) => {
-      setItems((prev) => {
-        const item = prev.find((i) => getId(i) === id)
-        if (!item) return prev
-
-        const nextQty = getQty(item) - 1
-
-        if (nextQty <= 0) {
-          return prev.filter((i) => getId(i) !== id)
-        }
-
-        return prev.map((i) => (getId(i) === id ? { ...i, qty: nextQty } : i))
-      })
-    },
-    [getId, getQty]
-  )
-
-  const removeFromCart = useCallback(
-    (id) => {
-      setItems((prev) => prev.filter((i) => getId(i) !== id))
-    },
-    [getId]
-  )
-
-  const clearCart = useCallback(() => {
-    setItems([])
-    try {
-      localStorage.removeItem("rosart_cart")
-    } catch {
-      // sin acción
-    }
+  const addToCart = useCallback(product => {
+    const current = findProduct(product?.id)
+    if (!current || current.stock < 1) return
+    setItems(prev => prev.some(i => i.id === current.id)
+      ? prev.map(i => i.id === current.id ? {...i, qty: Math.min(i.qty + 1, current.stock)} : i)
+      : [...prev, {...current, qty: 1}])
   }, [])
+  const incrementQty = useCallback(id => {
+    setItems(prev => prev.map(i => i.id === id ? {...i,qty:Math.min(i.stock,i.qty+1)} : i))
+  }, [])
+  const decrementQty = useCallback(id => {
+    setItems(prev => prev.map(i => i.id === id ? {...i,qty:i.qty-1} : i).filter(i => i.qty>0))
+  }, [])
+  const removeFromCart = useCallback(id => setItems(prev => prev.filter(i => i.id !== id)), [])
+  const clearCart = useCallback(() => setItems([]), [])
+  const total = useMemo(() => Math.round(items.reduce((sum,i) => sum + lineTotal(i.price,i.qty),0)*100)/100, [items])
 
-  const total = useMemo(() => {
-    return items.reduce((acc, i) => acc + Number(i.price || 0) * getQty(i), 0)
-  }, [items, getQty])
-
-  const value = useMemo(
-    () => ({
-      items,
-      addToCart,
-      incrementQty,
-      decrementQty,
-      removeFromCart,
-      clearCart,
-      total,
-    }),
-    [items, addToCart, incrementQty, decrementQty, removeFromCart, clearCart, total]
-  )
-
+  const value = useMemo(() => ({items,addToCart,incrementQty,decrementQty,removeFromCart,clearCart,total}),
+    [items,addToCart,incrementQty,decrementQty,removeFromCart,clearCart,total])
   return <CartContext.Provider value={value}>{children}</CartContext.Provider>
 }

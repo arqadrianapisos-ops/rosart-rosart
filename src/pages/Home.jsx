@@ -26,8 +26,7 @@ export default function Home() {
         <h2 className="sectionTitle">Quiénes somos</h2>
 
         <p className="about__text">
-          En <strong>Rosart</strong> diseñamos regalos artesanales exclusivos y de calidad premium:
-          Rosas eternas, cuadros florales, acuarelas.
+          En <strong>Rosart Barcelona</strong> diseñamos regalos artesanales: rosas eternas, cajas de regalo y detalles para ocasiones especiales.
         </p>
 
         <p className="about__highlight">
@@ -39,14 +38,13 @@ export default function Home() {
         </p>
 
         <p className="about__text">
-          <strong>Enviá amor</strong>, pero no cualquier amor: un amor que dure para siempre.
-          Nuestras cajas de rosas eternas duran años sin marchitarse y sin necesidad de mantenimiento.
+          <strong>Regala amor</strong> con detalles hechos a mano y pensados para perdurar.
         </p>
 
         <div className="badges">
-          <div className="badge">💳 <span>Pagos seguros</span></div>
-          <div className="badge">🏦 <span>Transferencia</span></div>
-          <div className="badge">🛡️ <span>Garantía</span></div>
+          <span>Elaboración artesanal</span>
+          <span>Entregas en Barcelona</span>
+          <span>Pedidos por WhatsApp</span>
         </div>
       </section>
     </>

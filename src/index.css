@@ -311,3 +311,19 @@ body {
 .sectionTitle {
   font-size: 42px;
 }
+
+/* Catálogo administrable */
+.catalogPhoto { object-fit: contain; background: #faf6f6; height: 300px; }
+.catalogThumbs { display: flex; gap: 8px; padding: 10px 12px 0; overflow-x: auto; }
+.catalogThumbs button { flex: 0 0 54px; width: 54px; height: 54px; padding: 2px; border: 1px solid #ddd; border-radius: 8px; background: #fff; cursor: pointer; }
+.catalogThumbs button[aria-pressed="true"] { border: 2px solid #7a3c3c; }
+.catalogThumbs img { width: 100%; height: 100%; object-fit: contain; display:block; border-radius: 5px; }
+.catalogDetails { font-size: 14px; color: #555; margin: 0 0 8px; }
+.homeCard__footer { gap: 10px; flex-wrap: wrap; }
+.pAddBtn:disabled { opacity: .5; cursor: not-allowed; }
+@media (max-width: 560px) {
+  header { flex-wrap: wrap; gap: 10px; }
+  header nav { order: 3; width: 100%; justify-content: center; flex-wrap: wrap; }
+  .catalogPhoto { height: 280px; }
+  .sectionTitle { font-size: 34px; }
+}

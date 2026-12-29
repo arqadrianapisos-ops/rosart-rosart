@@ -1,4 +1,5 @@
 import { useCart } from "../context/useCart.js"
+import { formatEUR, lineTotal, whatsappUrl } from "../data/commerce.js"
 
 export default function CartDrawer({ open, onClose }) {
   const { items, incrementQty, decrementQty, removeFromCart, clearCart, total } = useCart()
@@ -30,7 +31,7 @@ export default function CartDrawer({ open, onClose }) {
                     <strong style={{ display: "block" }}>{i.name}</strong>
 
                     <small style={{ display: "block", marginTop: 2 }}>
-                      ${i.price} · Subtotal: ${Number(i.price || 0) * Number(i.qty || 0)}
+                      {formatEUR(i.price)} · Subtotal: {formatEUR(lineTotal(i.price, i.qty))}
                     </small>
 
                     {/* Controles de cantidad */}
@@ -49,6 +50,7 @@ export default function CartDrawer({ open, onClose }) {
                       <button
                         type="button"
                         onClick={() => incrementQty(i.id)}
+                        disabled={i.qty >= i.stock}
                         style={styles.qtyBtn}
                         aria-label="Sumar"
                       >
@@ -71,15 +73,11 @@ export default function CartDrawer({ open, onClose }) {
             <div style={styles.footer}>
               <div style={styles.totalRow}>
                 <strong>Total</strong>
-                <strong>${total}</strong>
+                <strong>{formatEUR(total)}</strong>
               </div>
 
               <p style={{ fontSize: 14, marginBottom: 12 }}>
-                <strong>Formas de pago:</strong> Efectivo · Transferencia · Mercado Pago
-                <br />
-                <strong>Envíos:</strong> Rosario y alrededores · A coordinar
-                <br />
-                <strong>Facturación:</strong> Factura A o B
+                Envíos en Barcelona y alrededores, a coordinar. Disponibilidad, coste de entrega y forma de pago se confirman por WhatsApp.
               </p>
 
               <div style={styles.actions}>
@@ -89,20 +87,16 @@ export default function CartDrawer({ open, onClose }) {
 
                 <a
                   style={styles.primary}
-                  href={`https://wa.me/5491150518502?text=${encodeURIComponent(
-                    "Hola Rosart, quiero realizar este pedido:\n\n" +
-                      items
-                        .map((x) => `• ${x.name} x${x.qty} = $${Number(x.price || 0) * Number(x.qty || 0)}`)
-                        .join("\n") +
-                      `\n\nTotal: $${total}\n\n` +
-                      "Forma de pago: \n" +
-                      "Envío: \n" +
-                      "Necesito factura: Sí / No\n"
-                  )}`}
+                  href={whatsappUrl(
+                    "Hola Rosart, quisiera solicitar este pedido:\n\n" +
+                    items.map(x => "• " + x.name + " ×" + x.qty + " = " + formatEUR(lineTotal(x.price,x.qty))).join("\n") +
+                    "\n\nTotal de productos: " + formatEUR(total) +
+                    "\n¿Podemos confirmar disponibilidad, entrega y pago?"
+                  )}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                 >
-                  Finalizar por WhatsApp
+                  Solicitar por WhatsApp
                 </a>
               </div>
             </div>
@@ -118,16 +112,16 @@ const styles = {
     position: "fixed",
     inset: 0,
     background: "rgba(0,0,0,.35)",
-    zIndex: 40,
+    zIndex: 200,
   },
   drawer: {
     position: "fixed",
     top: 0,
     right: 0,
-    height: "100vh",
+    height: "100dvh",
     width: "min(420px, 92vw)",
     background: "#fff",
-    zIndex: 50,
+    zIndex: 201,
     padding: 16,
     display: "flex",
     flexDirection: "column",
@@ -152,6 +146,7 @@ const styles = {
     padding: 0,
     margin: "12px 0",
     display: "grid",
+    alignContent: "start",
     gap: 12,
     overflow: "auto",
     flex: 1,
@@ -198,7 +193,7 @@ const styles = {
     border: "1px solid #ddd",
     background: "white",
     borderRadius: 10,
-    padding: "8px 10px",
+    padding: "8px",
     cursor: "pointer",
   },
   footer: {

@@ -9,7 +9,7 @@ export default function InfoCompra() {
 
   const grid = {
     display: "grid",
-    gridTemplateColumns: "repeat(3, minmax(0, 1fr))",
+    gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 220px), 1fr))",
     gap: 12,
     marginTop: 10,
   }
@@ -32,21 +32,21 @@ export default function InfoCompra() {
         <div style={item}>
           <div style={title}>🚚 Envíos</div>
           <div>
-            Entregas coordinadas según zona y disponibilidad.
+            Entregas en Barcelona y alrededores, según zona y disponibilidad.
           </div>
         </div>
 
         <div style={item}>
           <div style={title}>💳 Formas de pago</div>
           <div>
-            Transferencia bancaria, efectivo y otros medios a coordinar.
+            Consulta las formas de pago al confirmar tu pedido.
           </div>
         </div>
 
         <div style={item}>
-          <div style={title}>🧾 Facturación</div>
+          <div style={title}>🛍️ Pedidos</div>
           <div>
-            Emisión de comprobante /factura.Si necesitas factura A, indica nombre /empresa,cuit y dirección.
+            Confirma la disponibilidad y los detalles de tu pedido por WhatsApp.
           </div>
         </div>
       </div>
