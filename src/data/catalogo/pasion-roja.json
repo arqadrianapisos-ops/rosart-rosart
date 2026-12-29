@@ -1,8 +1,17 @@
 {
   "name": "Pasión Roja",
   "category": "Cajas de regalo",
-  "description": "Caja redonda con rosas eternas artesanales de satén rojo.",
+  "description": "🌹 **PASIÓN ROJA – Un ramo que florece para siempre**\n\nUna expresión de amor y elegancia que perdura en el tiempo.\n\nPasión Roja es una delicada composición de rosas artesanales de tela satinada, cuidadosamente elaboradas y presentadas en una elegante caja redonda.\n\nEl intenso color de las rosas, combinado con pequeños detalles florales y hojas decorativas, crea un conjunto romántico, sofisticado y lleno de encanto.\n\nCada rosa está realizada artesanalmente, cuidando la forma de sus pétalos y los acabados para conseguir una composición armoniosa y duradera.\n\nA diferencia de las flores naturales, estas rosas conservan su belleza con el paso del tiempo y no necesitan agua ni mantenimiento.\n\nUn regalo especial para expresar amor, celebrar momentos importantes o sorprender a alguien con un detalle que podrá conservar durante años.\n\nLas medidas son aproximadas y pueden presentar pequeñas variaciones debido a su elaboración artesanal.\n\n**🎨 Colores y personalización**\n\nCreamos composiciones adaptadas a tus gustos y a cada ocasión.\n\nOpciones disponibles:\n\n- Rosas en diferentes colores, según disponibilidad.\n- Posibilidad de combinar dos o más tonos.\n- Personalización de la caja con nombres, iniciales, fechas o frases especiales.\n- Vinilo decorativo en dorado, plateado, blanco, negro o rojo.\n- Tarjeta personalizada con dedicatoria.\n- Cintas y lazos decorativos.\n- Posibilidad de adaptar los detalles florales a los colores elegidos.\n- Composiciones especiales para celebraciones y regalos por encargo.\n\nLas personalizaciones especiales pueden tener un coste adicional según el diseño solicitado.\n\n**🎁 Un regalo perfecto para:**\n\n- San Valentín y Sant Jordi.\n- Aniversarios y cumpleaños.\n- Día de la Madre.\n- Pedidas de mano y celebraciones románticas.\n- Bodas y ocasiones especiales.\n- Agradecimientos y felicitaciones.\n- Sorprender a alguien sin necesidad de esperar una fecha especial.\n\n**Características del producto**\n\n✔ Rosas artesanales de tela satinada.\n\n✔el precio corresponde al tamaño antes detallado, para otros tamaños consultar\n\n",
+  "dimensions": "diametro 13cm altura 18 cm",
+  "price": 55,
+  "salePrice": 53,
+  "image": "/img/catalogo/d8.jpeg",
+  "gallery": [
+    "/img/catalogo/d6.jpeg",
+    "/img/catalogo/03_ramo_rosas_01.jpg"
+  ],
+  "stock": 3,
   "madeToOrder": true,
   "leadHours": 48,
-  "active": false
+  "active": true
 }
