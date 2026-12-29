@@ -2,7 +2,15 @@
   "name": "Caja Celebración",
   "category": "Cajas de regalo",
   "description": "Caja regalo con cava, copa y bombones Ferrero Rocher.",
+  "dimensions": "20cm x 20cm",
+  "price": 30,
+  "salePrice": 27.98,
+  "image": "/img/catalogo/detalle1.webp",
+  "gallery": [
+    "/img/catalogo/caja-rosa3.jpeg"
+  ],
+  "stock": 5,
   "madeToOrder": true,
   "leadHours": 48,
-  "active": false
+  "active": true
 }
