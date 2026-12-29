@@ -4,6 +4,12 @@
   "description": "Rosa artesanal de satén en cúpula con luz LED y musgo.",
   "dimensions": "10 × 18 cm",
   "price": 9.9,
+  "image": "/img/catalogo/rosa4.jpeg",
+  "gallery": [
+    "/img/catalogo/rosa2.jpeg"
+  ],
+  "stock": 3,
   "madeToOrder": true,
-  "active": false
+  "leadHours": 46,
+  "active": true
 }
