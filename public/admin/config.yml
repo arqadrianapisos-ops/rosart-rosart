@@ -1,0 +1,69 @@
+backend:
+  name: github
+  repo: arqadrianapisos-ops/rosart-rosart
+  branch: main
+  site_domain: graceful-syrniki-21c830.netlify.app
+
+locale: es
+site_url: https://rosart.store
+display_url: https://graceful-syrniki-21c830.netlify.app
+media_folder: public/img/catalogo
+public_folder: /img/catalogo
+show_preview_links: false
+
+collections:
+  - name: productos
+    label: Productos
+    label_singular: Producto
+    folder: src/data/catalogo
+    create: true
+    delete: true
+    format: json
+    extension: json
+    identifier_field: name
+    slug: "{{slug}}"
+    summary: "{{name}} · {{category}}"
+    editor:
+      preview: false
+    fields:
+      - { label: Nombre, name: name, widget: string }
+      - label: Categoría
+        name: category
+        widget: select
+        options: ["Cajas de regalo", "Ramos", "Cúpulas y campanas", "Bienestar", "Accesorios", "Decoración", "Otros"]
+        default: "Cajas de regalo"
+      - { label: Descripción, name: description, widget: text, required: false }
+      - { label: Medidas, name: dimensions, widget: string, required: false }
+      - label: Precio de venta (€)
+        name: price
+        widget: number
+        value_type: float
+        min: 0.01
+        step: 0.01
+        required: false
+        hint: "Precio final al público. Déjalo vacío si falta confirmar."
+      - label: Precio promocional (€)
+        name: salePrice
+        widget: number
+        value_type: float
+        min: 0.01
+        step: 0.01
+        required: false
+      - label: Fotografía principal real
+        name: image
+        widget: image
+        required: false
+        hint: "Sube únicamente una fotografía del producto real."
+      - label: Fotografías adicionales
+        name: gallery
+        widget: list
+        required: false
+        field: { label: Fotografía, name: photo, widget: image }
+      - { label: Unidades disponibles, name: stock, widget: number, value_type: int, min: 0, required: false }
+      - { label: Preparación por encargo, name: madeToOrder, widget: boolean, default: true }
+      - { label: Plazo de preparación (horas), name: leadHours, widget: number, value_type: int, min: 0, required: false }
+      - label: Mostrar en la tienda
+        name: active
+        widget: boolean
+        default: false
+        hint: "Activa solo cuando fotos, precio y descripción sean correctos. La web actual permanece bloqueada hasta aprobar la publicación."
