@@ -1,4 +1,5 @@
 import { useState } from "react"
+import { Link } from "react-router-dom"
 import { whatsappUrl } from "../data/commerce.js"
 
 export default function Contact() {
@@ -24,7 +25,7 @@ export default function Contact() {
           <label htmlFor="contact-message">Tu consulta</label>
           <textarea id="contact-message" value={message} onChange={e => setMessage(e.target.value)} rows={5} required />
           <button className="pAddBtn contactWhatsApp" type="submit">Abrir consulta en WhatsApp</button>
-          <small>Se abrirá WhatsApp con tu mensaje preparado. Puedes revisarlo antes de enviarlo.</small>
+          <small>Se abrirá WhatsApp con tu mensaje preparado. Puedes revisarlo antes de enviarlo. Usamos tus datos para atender tu consulta y gestionar tu pedido. Consulta nuestra <Link to="/privacidad" style={{textDecoration:"underline"}}>política de privacidad</Link>.</small>
         </form>
       </div>
     </section>
