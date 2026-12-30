@@ -5,7 +5,7 @@ import { formatEUR, lineTotal, whatsappUrl } from "../data/commerce.js"
 const shippingZones = [
   { id: "local", label: "Hasta 3 km", fee: 3, color: "#7bad79" },
   { id: "near", label: "Más de 3 y hasta 8 km", fee: 5, color: "#78a9cc" },
-  { id: "outside", label: "Más de 8 km", fee: null, color: "#d9a34d" },
+  { id: "outside", label: "Más de 8 km · España y Europa", fee: null, color: "#d9a34d" },
 ]
 
 export default function CartDrawer({ open, onClose }) {
@@ -100,7 +100,7 @@ export default function CartDrawer({ open, onClose }) {
                     <strong>{z.fee === null ? "Consultar" : formatEUR(z.fee)}</strong>
                   </label>
                 ))}
-                <small style={styles.shippingNote}>Distancia desde Carrer de Provença, 50, Barcelona. Elige la zona si la conoces; si no, te confirmamos el envío por WhatsApp.</small>
+                <small style={styles.shippingNote}>Distancia desde Carrer de Provença, 50, Barcelona. Para otros destinos de España y Europa, consultamos envío por Correos o transportista según código postal, peso y producto.</small>
               </fieldset>
 
               <div style={styles.totalRow} aria-live="polite">
@@ -112,7 +112,7 @@ export default function CartDrawer({ open, onClose }) {
                 <strong>{estimatedTotal === null ? "Por confirmar" : formatEUR(estimatedTotal)}</strong>
               </div>
               <p style={{ fontSize: 13, margin: "8px 0 12px" }}>
-                Confirmamos disponibilidad, dirección, horario de entrega, tarifa definitiva y forma de pago por WhatsApp. Preparación de productos personalizados: 48 h. Entregas urgentes: consultar disponibilidad. No se realizará ningún cobro aquí.
+                Confirmamos disponibilidad, dirección, horario de entrega, tarifa definitiva y forma de pago por WhatsApp. Preparación de productos personalizados: 48 h. Entregas urgentes: consultar disponibilidad. Los envíos fuera de las zonas locales están sujetos a disponibilidad, restricciones y presupuesto previo. No se realizará ningún cobro aquí.
               </p>
 
               <div style={styles.actions}>
@@ -126,7 +126,7 @@ export default function CartDrawer({ open, onClose }) {
                     "Hola Rosart, quisiera solicitar este pedido:\n\n" +
                     items.map(x => "• " + x.name + " ×" + x.qty + " = " + formatEUR(lineTotal(x.price,x.qty))).join("\n") +
                     "\n\nTotal de productos: " + formatEUR(total) +
-                    "\nZona de entrega: " + (zone?.label || "Por confirmar") + "\nEnvío estimado: " + (fee === null ? "Por confirmar" : formatEUR(fee)) + (estimatedTotal === null ? "" : "\nTotal estimado: " + formatEUR(estimatedTotal)) + "\n¿Podemos confirmar disponibilidad, dirección de entrega y pago?"
+                    "\nZona de entrega: " + (zone?.label || "Por confirmar") + "\nEnvío estimado: " + (fee === null ? "Por confirmar" : formatEUR(fee)) + (estimatedTotal === null ? "" : "\nTotal estimado: " + formatEUR(estimatedTotal)) + "\n¿Podemos confirmar disponibilidad, país, código postal, dirección de entrega y pago?"
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
