@@ -15,6 +15,7 @@ export default function Products() {
     <section style={{ padding: 20 }}>
       {featured ? <div className="productDetailNav"><Link to="/productos">← Ver todos los productos</Link></div> : <h2 className="sectionTitle">Nuestros productos</h2>}
 
+      <p style={{maxWidth:1180,margin:"0 auto 18px",textAlign:"center",fontSize:14,color:"#6d5057"}}>Todos los precios incluyen los impuestos aplicables. Los gastos de envío se calculan por separado.</p>
       {products.length === 0 && <p style={{textAlign:"center"}}>Estamos preparando el catálogo. Puedes consultarnos por WhatsApp.</p>}
       <div style={featured ? { maxWidth: 1050, margin: "0 auto" } : grid}>
         {displayProducts.map((p) => (
