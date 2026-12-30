@@ -1,0 +1,19 @@
+{
+  "name": "Caja Brindis - Amor o  Amistad",
+  "category": "Cajas de regalo",
+  "description": "Elegante caja de regalo premium en tonos rojos y dorados, que incluye una mini botella de cava semiseco, una copa y deliciosos bombones Ferrero Rocher.\n\nUna presentación sofisticada, ideal para cumpleaños, aniversarios, felicitaciones y celebraciones especiales.\n\nPersonalización: puedes añadir nombres, fechas o mensajes a la copa o a la caja, por encargo y con coste adicional.",
+  "dimensions": "ancho 15cm  largo 23cm  altura 9cm",
+  "price": 38.98,
+  "salePrice": 37,
+  "image": "/img/catalogo/caja-brindis-felicdd-1.jpeg",
+  "gallery": [
+    "/img/catalogo/caja11.jpeg",
+    "/img/catalogo/caja-brindis2.png",
+    "/img/catalogo/cajaa.jpeg",
+    "/img/catalogo/cajaaa.jpeg"
+  ],
+  "stock": 2,
+  "madeToOrder": true,
+  "leadHours": 46,
+  "active": true
+}
