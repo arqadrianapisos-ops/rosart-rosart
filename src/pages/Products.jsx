@@ -1,3 +1,4 @@
+import { useSearchParams } from "react-router-dom"
 import { products } from "../data/catalogo.js"
 import ProductCard from "../components/ProductCard"
 import { useCart } from "../context/useCart.js"
@@ -5,6 +6,10 @@ import InfoCompra from "../components/InfoCompra.jsx"
 
 export default function Products() {
   const { addToCart, items } = useCart()
+  const [params] = useSearchParams()
+  const featuredId = params.get("destacado")
+  const featured = products.find(p => p.id === featuredId)
+  const displayProducts = featured ? [featured, ...products.filter(p => p.id !== featuredId)] : products
 
   return (
     <section style={{ padding: 20 }}>
@@ -12,7 +17,7 @@ export default function Products() {
 
       {products.length === 0 && <p style={{textAlign:"center"}}>Estamos preparando el catálogo. Puedes consultarnos por WhatsApp.</p>}
       <div style={grid}>
-        {products.map((p) => (
+        {displayProducts.map((p) => (
           <ProductCard
             key={p.id}
             product={p}
