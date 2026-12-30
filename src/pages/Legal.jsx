@@ -1,0 +1,62 @@
+import { Link } from "react-router-dom"
+import { whatsappUrl } from "../data/commerce.js"
+
+// BORRADOR. No publicar hasta completar todos los datos y revisar las obligaciones de la actividad.
+const business = {
+  legalName: "[Titular fiscal pendiente de confirmar]",
+  nif: "[NIF/CIF pendiente]",
+  address: "[Dirección comercial pendiente]",
+  email: "[Correo comercial pendiente]",
+  registry: "[Datos de registro o autorización, si corresponde]",
+}
+const contactLink = <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer">WhatsApp de Rosart</a>
+
+export default function Legal({ page }) {
+  const title = {notice:"Aviso legal",privacy:"Política de privacidad",purchase:"Condiciones de compra",cookies:"Cookies y almacenamiento local"}[page]
+  return <section className="legalPage">
+    <Link className="legalBack" to="/">← Volver a Rosart</Link>
+    <h1 className="sectionTitle">{title}</h1>
+    <p className="legalDraft">Borrador pendiente de revisión y datos fiscales. No publicar esta versión.</p>
+    {page === "notice" && <>
+      <h2>Identificación del comercio</h2>
+      <p>Rosart Barcelona es una tienda de regalos artesanales.</p>
+      <dl>
+        <dt>Titular</dt><dd>{business.legalName}</dd>
+        <dt>NIF/CIF</dt><dd>{business.nif}</dd>
+        <dt>Dirección</dt><dd>{business.address}</dd>
+        <dt>Correo electrónico</dt><dd>{business.email}</dd>
+        <dt>Contacto</dt><dd>{contactLink}</dd>
+        <dt>Registro y autorizaciones</dt><dd>{business.registry}</dd>
+      </dl>
+      <h2>Uso del sitio</h2><p>El catálogo permite consultar los productos y preparar una solicitud de pedido por WhatsApp. No se realiza ningún cobro en la web. Las condiciones aplicables se encuentran en las <Link to="/condiciones-compra">condiciones de compra</Link>.</p>
+      <h2>Propiedad intelectual</h2><p>Los textos, fotografías y elementos de marca de Rosart se protegen conforme a la normativa aplicable y a los derechos de sus titulares. Las marcas de terceros pertenecen a sus respectivos titulares.</p>
+    </>}
+    {page === "privacy" && <>
+      <h2>Responsable y contacto</h2><p>{business.legalName}, {business.address}. Correo: {business.email}. Contacto: {contactLink}.</p>
+      <h2>Datos y finalidad</h2><p>Tratamos los datos facilitados al consultar o pedir un producto, como nombre, teléfono, mensajes, datos de entrega y facturación, para responder, preparar el pedido, gestionar la entrega, atender incidencias y cumplir las obligaciones legales. El formulario de contacto prepara un mensaje para enviar a WhatsApp; no lo envía a un servidor de Rosart desde la web.</p>
+      <h2>Base jurídica</h2><p>Las consultas vinculadas a pedidos se atienden para tramitar solicitudes previas a una posible contratación; los pedidos se gestionan para ejecutar el contrato. La documentación fiscal y contable se conserva por obligación legal.</p>
+      <h2>Conservación</h2><p>Los datos se conservan durante la gestión de la consulta o pedido y después únicamente durante los plazos aplicables a obligaciones legales y posibles responsabilidades.</p>
+      <h2>Destinatarios y servicios externos</h2><p>El sitio está alojado en Netlify. Las solicitudes se envían mediante WhatsApp, servicio externo con su propia política de privacidad. Cuando corresponda, pueden intervenir proveedores necesarios para la entrega, el pago o la gestión administrativa, así como autoridades legalmente competentes. [Confirmar destinatarios, contratos de tratamiento y garantías de transferencias internacionales antes de publicar].</p>
+      <p>No se deben enviar datos de tarjetas ni credenciales bancarias por WhatsApp. [Confirmar tratamientos adicionales, comunicaciones comerciales y decisiones automatizadas].</p>
+      <h2>Tus derechos</h2><p>Puedes solicitar acceso, rectificación, supresión, limitación, oposición o portabilidad cuando proceda, y retirar tu consentimiento si el tratamiento se basa en él. Contacta en {business.email}. También puedes presentar una reclamación ante la <a href="https://www.aepd.es/" target="_blank" rel="noopener noreferrer">Agencia Española de Protección de Datos</a>.</p>
+      <p>Consulta también <Link to="/cookies">Cookies y almacenamiento local</Link>.</p>
+    </>}
+    {page === "purchase" && <>
+      <h2>Cómo realizar un pedido</h2><p>Elige los productos o consulta directamente por WhatsApp. El carrito permite estimar el importe, pero no supone una compra ni un cobro. Antes de aceptar el pedido, confirmaremos por escrito sus características, disponibilidad, personalización, precio total, impuestos aplicables, entrega y forma de pago. [Confirmar que todos los precios mostrados incluyen impuestos aplicables].</p>
+      <h2>Preparación y personalización</h2><p>Los productos por encargo se preparan en 48 horas, salvo que se acuerde otro plazo. La personalización y cualquier coste adicional se confirman antes de aceptar el pedido. Las pequeñas variaciones propias del trabajo artesanal no excluyen los derechos legales de conformidad del producto.</p>
+      <h2>Entregas en Barcelona</h2><ul><li>Hasta 3 km: 3 €.</li><li>Más de 3 y hasta 8 km: 5 €.</li><li>Más de 8 km: consultar.</li></ul><p>Calculamos la distancia desde nuestra dirección comercial. El importe y la fecha de entrega definitivos se confirman por WhatsApp antes de formalizar el pedido.</p>
+      <h2>Pago</h2><p>La forma de pago se acuerda con el cliente antes de confirmar el pedido. Esta web no solicita ni procesa datos bancarios. [Completar medios de pago admitidos].</p>
+      <h2>Derecho de desistimiento</h2><p>En las compras a distancia de productos que no estén excluidos legalmente, puedes desistir sin indicar motivo dentro de los 14 días naturales desde su recepción. Comunica tu decisión de forma inequívoca a {business.email} o a la dirección comercial. Puedes usar el modelo inferior, aunque no es obligatorio.</p>
+      <p>Devuelve el producto dentro de los 14 días naturales siguientes a la comunicación. Se devolverán los pagos, incluidos los gastos de entrega ordinaria cuando correspondan, en el plazo legal de 14 días desde la comunicación; en los casos previstos por la ley, el reembolso puede esperar a recibir el bien o prueba de su devolución. [Confirmar quién asume los costes directos de devolución y dirección de retorno].</p>
+      <p>El desistimiento no se aplica a bienes confeccionados según especificaciones individuales o claramente personalizados, ni a las demás excepciones legales que resulten aplicables. La mera elaboración artesanal o por encargo no supone por sí sola una excepción. Esto no limita los derechos por falta de conformidad.</p>
+      <h2>Modelo de desistimiento</h2><div className="legalForm"><p>A la atención de {business.legalName}, {business.address}, {business.email}:</p><p>Comunico que desisto del contrato de venta de los siguientes bienes: __________.</p><p>Pedido el / recibido el: __________.</p><p>Nombre y dirección del consumidor: __________.</p><p>Fecha: __________. Firma (solo si se presenta en papel): __________.</p></div>
+      <h2>Garantía y reclamaciones</h2><p>Si un producto llega dañado, es incorrecto o no resulta conforme al contrato, contacta con Rosart. Se aplican las medidas y plazos de garantía legal que correspondan, sin perjuicio de tus derechos como consumidor. Puedes acudir también a la <a href="https://consum.gencat.cat/" target="_blank" rel="noopener noreferrer">Agència Catalana del Consum</a>.</p>
+      <h2>Productos con alimentos y bebidas</h2><p>Los productos que incluyen alcohol solo se venden y entregan a personas mayores de edad. [Confirmar procedimiento de verificación de edad, autorizaciones aplicables e información alimentaria y alérgenos de cada producto antes de ofrecerlo].</p>
+    </>}
+    {page === "cookies" && <>
+      <h2>Almacenamiento del carrito</h2><p>La tienda utiliza almacenamiento local del navegador para conservar los identificadores y cantidades de los productos que añades al carrito. La clave utilizada es <code>rosart_cart_es_v1</code>. Se mantiene en tu navegador hasta que vacíes el carrito o elimines los datos del sitio. No contiene tu nombre, teléfono ni datos bancarios.</p>
+      <h2>Servicios de terceros</h2><p>Al elegir un enlace a WhatsApp accederás a un servicio externo, sujeto a sus propias condiciones y tecnologías. [Verificar las cookies y tecnologías de almacenamiento realmente utilizadas por el sitio y su alojamiento antes de publicar esta política].</p>
+      <h2>Gestionar el almacenamiento</h2><p>Puedes eliminar los datos almacenados desde la configuración de tu navegador. Si lo haces, el carrito dejará de recordar los productos seleccionados.</p>
+    </>}
+  </section>
+}
