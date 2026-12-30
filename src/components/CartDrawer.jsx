@@ -1,8 +1,20 @@
+import { useState } from "react"
 import { useCart } from "../context/useCart.js"
 import { formatEUR, lineTotal, whatsappUrl } from "../data/commerce.js"
 
+const shippingZones = [
+  { id: "local", label: "Hasta 3 km", fee: 3, color: "#7bad79" },
+  { id: "near", label: "Más de 3 y hasta 8 km", fee: 5, color: "#78a9cc" },
+  { id: "outside", label: "Más de 8 km", fee: null, color: "#d9a34d" },
+]
+
 export default function CartDrawer({ open, onClose }) {
   const { items, incrementQty, decrementQty, removeFromCart, clearCart, total } = useCart()
+
+  const [zoneId, setZoneId] = useState("")
+  const zone = shippingZones.find(z => z.id === zoneId)
+  const fee = zone?.fee ?? null
+  const estimatedTotal = fee === null ? null : Math.round((total + fee) * 100) / 100
 
   if (!open) return null
 
@@ -72,16 +84,38 @@ export default function CartDrawer({ open, onClose }) {
 
             <div style={styles.footer}>
               <div style={styles.totalRow}>
-                <strong>Total</strong>
+                <strong>Subtotal de productos</strong>
                 <strong>{formatEUR(total)}</strong>
               </div>
 
-              <p style={{ fontSize: 14, marginBottom: 12 }}>
-                Envíos en Barcelona y alrededores, a coordinar. Disponibilidad, coste de entrega y forma de pago se confirman por WhatsApp.
+              <fieldset style={styles.shipping}>
+                <legend style={styles.shippingTitle}>Tarifas de entrega</legend>
+                {shippingZones.map(z => (
+                  <label key={z.id} style={styles.zoneRow}>
+                    <input type="radio" name="rosart-shipping-zone" value={z.id} checked={zoneId === z.id}
+                      onChange={() => setZoneId(z.id)} style={{ accentColor: "#7a3c3c" }} />
+                    <span aria-hidden="true" style={{ ...styles.zoneDot, background: z.color }} />
+                    <span style={{ flex: 1 }}>{z.label}</span>
+                    <strong>{z.fee === null ? "Consultar" : formatEUR(z.fee)}</strong>
+                  </label>
+                ))}
+                <small style={styles.shippingNote}>Distancia desde nuestra dirección comercial. Elige la zona si la conoces; si no, te confirmamos el envío por WhatsApp.</small>
+              </fieldset>
+
+              <div style={styles.totalRow} aria-live="polite">
+                <strong>Envío</strong>
+                <span>{fee === null ? "Por confirmar" : formatEUR(fee)}</span>
+              </div>
+              <div style={styles.totalRow} aria-live="polite">
+                <strong>Total estimado</strong>
+                <strong>{estimatedTotal === null ? "Por confirmar" : formatEUR(estimatedTotal)}</strong>
+              </div>
+              <p style={{ fontSize: 13, margin: "8px 0 12px" }}>
+                Confirmamos disponibilidad, dirección de entrega, tarifa definitiva y forma de pago por WhatsApp. No se realizará ningún cobro aquí.
               </p>
 
               <div style={styles.actions}>
-                <button onClick={clearCart} style={styles.secondary} type="button">
+                <button onClick={() => { clearCart(); setZoneId("") }} style={styles.secondary} type="button">
                   Vaciar
                 </button>
 
@@ -91,7 +125,7 @@ export default function CartDrawer({ open, onClose }) {
                     "Hola Rosart, quisiera solicitar este pedido:\n\n" +
                     items.map(x => "• " + x.name + " ×" + x.qty + " = " + formatEUR(lineTotal(x.price,x.qty))).join("\n") +
                     "\n\nTotal de productos: " + formatEUR(total) +
-                    "\n¿Podemos confirmar disponibilidad, entrega y pago?"
+                    "\nZona de entrega: " + (zone?.label || "Por confirmar") + "\nEnvío estimado: " + (fee === null ? "Por confirmar" : formatEUR(fee)) + (estimatedTotal === null ? "" : "\nTotal estimado: " + formatEUR(estimatedTotal)) + "\n¿Podemos confirmar disponibilidad, dirección de entrega y pago?"
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -126,6 +160,7 @@ const styles = {
     display: "flex",
     flexDirection: "column",
     boxShadow: "-10px 0 30px rgba(0,0,0,.15)",
+    overflowY: "auto",
   },
   header: {
     display: "flex",
@@ -148,8 +183,7 @@ const styles = {
     display: "grid",
     alignContent: "start",
     gap: 12,
-    overflow: "auto",
-    flex: 1,
+    flex: "0 0 auto",
   },
   item: {
     display: "flex",
@@ -199,7 +233,19 @@ const styles = {
   footer: {
     borderTop: "1px solid #eee",
     paddingTop: 12,
+    marginTop: "auto",
   },
+  shipping: {
+    border: "1px solid #e8dfdf",
+    borderRadius: 12,
+    margin: "10px 0 14px",
+    padding: "8px 10px 10px",
+    minWidth: 0,
+  },
+  shippingTitle: { fontWeight: 700, color: "#7a3c3c", padding: "0 5px" },
+  zoneRow: { display: "flex", alignItems: "center", gap: 7, padding: "9px 0", cursor: "pointer", fontSize: 14 },
+  zoneDot: { width: 10, height: 10, flex: "0 0 10px", borderRadius: "50%" },
+  shippingNote: { display: "block", color: "#555", fontSize: 12, marginTop: 4 },
   totalRow: {
     display: "flex",
     justifyContent: "space-between",
