@@ -15,7 +15,7 @@ export default function Contact() {
       <div className="contact__grid">
         <div>
           <h3>Rosart Barcelona</h3>
-          <p>Consulta sobre regalos, personalización, disponibilidad y entregas en Barcelona y alrededores.</p>
+          <p>Haz tu pedido desde cualquier lugar para entregar un regalo en Barcelona. También puedes consultarnos por envíos a otros destinos de España y Europa, personalización y disponibilidad.</p>
           <a className="pAddBtn contactWhatsApp" href={whatsappUrl()} target="_blank" rel="noopener noreferrer">Contactar por WhatsApp</a>
         </div>
         <form className="contact__form" onSubmit={handleSubmit}>
