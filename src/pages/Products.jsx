@@ -1,4 +1,4 @@
-import { useSearchParams } from "react-router-dom"
+import { Link, useSearchParams } from "react-router-dom"
 import { products } from "../data/catalogo.js"
 import ProductCard from "../components/ProductCard"
 import { useCart } from "../context/useCart.js"
@@ -9,18 +9,19 @@ export default function Products() {
   const [params] = useSearchParams()
   const featuredId = params.get("destacado")
   const featured = products.find(p => p.id === featuredId)
-  const displayProducts = featured ? [featured, ...products.filter(p => p.id !== featuredId)] : products
+  const displayProducts = featured ? [featured] : products
 
   return (
     <section style={{ padding: 20 }}>
-      <h2 className="sectionTitle">Nuestros productos</h2>
+      {featured ? <div className="productDetailNav"><Link to="/productos">← Ver todos los productos</Link></div> : <h2 className="sectionTitle">Nuestros productos</h2>}
 
       {products.length === 0 && <p style={{textAlign:"center"}}>Estamos preparando el catálogo. Puedes consultarnos por WhatsApp.</p>}
-      <div style={grid}>
+      <div style={featured ? { maxWidth: 1050, margin: "0 auto" } : grid}>
         {displayProducts.map((p) => (
           <ProductCard
             key={p.id}
             product={p}
+            detail={!!featured}
             currentQty={items.find(item => item.id === p.id)?.qty || 0}
             onAdd={() => addToCart(p)}
           />
