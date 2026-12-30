@@ -12,7 +12,7 @@ export default function Home() {
           <div className="featuredOffer__inner">
             <img className="featuredOffer__photo" src={featured.image} alt={featured.name} />
             <div className="featuredOffer__info">
-              <span className="featuredOffer__label">Precio especial</span>
+              <span className="featuredOffer__label">Promoción del mes</span>
               <h2>{featured.featuredTitle || featured.name}</h2>
             </div>
             <strong className="featuredOffer__price">{formatEUR(featured.price)}</strong>
@@ -29,13 +29,14 @@ export default function Home() {
             Regalos que <em>florecen</em> para siempre
           </h2>
           <p className="hero__subtitle">
-            Detalles artesanales y elegantes para celebrar momentos que perduran.
+            Rosas de satén y regalos artesanales para celebrar momentos que perduran.
           </p>
 
           <Link className="hero__cta" to="/productos">
             Ver catálogo
           </Link>
         </div>
+        <small className="hero__imageNote">Imagen ilustrativa</small>
       </section>
 
       {/* QUIÉNES SOMOS */}

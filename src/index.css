@@ -50,7 +50,7 @@ header {
   min-height: 520px;
   height: calc(100vh - 70px);
   max-height: 680px;
-  background-image: url("/img/catalogo/d8.jpeg");
+  background-image: url("/img/rosart-portada.webp");
   background-size: cover;
   background-position: center;
   position: relative;
@@ -354,20 +354,20 @@ body {
 .catalogActions .pAddBtn:focus-visible { outline-color: #843d49; }
 
 /* Precio destacado visible al entrar */
-.featuredOffer { background: #773c49; color: #fff; padding: 14px 20px; }
+.featuredOffer { background: #ecd6da; color: #692f3b; padding: 14px 20px; }
 .featuredOffer__inner {
   max-width: 1180px; margin: 0 auto; display: grid;
   grid-template-columns: 76px minmax(0, 1fr) auto auto;
   align-items: center; gap: 20px;
 }
 .featuredOffer__photo { width: 76px; height: 96px; border-radius: 12px; object-fit: cover; background: #f4e9e9; border: 1px solid #dcb4be; }
-.featuredOffer__label { color: #f3d9df; font-size: 13px; font-weight: 700; }
+.featuredOffer__label { color: #773c49; font-size: 13px; font-weight: 700; }
 .featuredOffer__info h2 { font-family: Georgia, serif; font-size: clamp(24px, 3vw, 32px); margin: 0; line-height: 1.15; }
-.featuredOffer__subtitle { font-size: 14px; color: #f8e9eb; }
-.featuredOffer__price { font-family: Georgia, serif; font-size: clamp(26px, 4vw, 38px); white-space: nowrap; color: #fff0f2; }
-.featuredOffer__cta { background: #f2dce0; border: 1px solid #f2dce0; color: #692f3b; border-radius: 999px; padding: 10px 20px; font-weight: 700; text-align: center; text-decoration: none; }
-.featuredOffer__cta:hover { background: #fff0f2; text-decoration: none; }
-.featuredOffer__cta:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+.featuredOffer__subtitle { font-size: 14px; color: #773c49; }
+.featuredOffer__price { font-family: Georgia, serif; font-size: clamp(26px, 4vw, 38px); white-space: nowrap; color: #692f3b; }
+.featuredOffer__cta { background: #773c49; border: 1px solid #773c49; color: #fff; border-radius: 999px; padding: 10px 20px; font-weight: 700; text-align: center; text-decoration: none; }
+.featuredOffer__cta:hover { background: #692f3b; text-decoration: none; }
+.featuredOffer__cta:focus-visible { outline: 3px solid #692f3b; outline-offset: 3px; }
 @media (max-width: 620px) {
   .featuredOffer { padding: 12px 14px; }
   .featuredOffer__inner { grid-template-columns: 65px minmax(0, 1fr) auto; gap: 8px 12px; }
@@ -440,10 +440,13 @@ body {
   .catalogCard--detail .catalogActions { max-width: none; }
 }
 
-/* Portada panorámica con acercamiento de la fotografía original de Rosart */
-.hero { background-image:url("/img/catalogo/d8.jpeg"); background-size:cover; background-position:center 25%; background-repeat:no-repeat; }
-.hero__overlay {background:linear-gradient(90deg,rgba(40,13,22,.72) 0%,rgba(40,13,22,.42) 38%,rgba(40,13,22,.06) 80%,transparent 100%);}
+/* Portada panorámica ilustrativa de rosas de satén Rosart */
+.hero { background-image:url("/img/rosart-portada.webp"); background-size:cover; background-position:center; background-repeat:no-repeat; }
+.hero__overlay {background:linear-gradient(90deg,rgba(40,13,22,.38) 0%,rgba(40,13,22,.20) 38%,transparent 76%);}
 @media (max-width:760px) {
-  .hero {background-size:cover; background-position:center 24%; min-height:520px;}
-  .hero__overlay {background:linear-gradient(0deg,rgba(40,13,22,.78) 0%,rgba(40,13,22,.45) 35%,transparent 88%);}
+  .hero {background-size:cover; background-position:60% center; min-height:520px;}
+  .hero__overlay {background:linear-gradient(0deg,rgba(40,13,22,.82) 0%,rgba(40,13,22,.52) 35%,transparent 88%);}
 }
+
+.hero__imageNote { position:absolute; bottom:10px; left:56px; padding:2px 6px; border-radius:4px; background:rgba(40,13,22,.60); color:#fff; font-size:11px; }
+@media (max-width:760px) { .hero__imageNote { left:18px; } }
