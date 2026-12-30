@@ -75,7 +75,7 @@ export default function Home() {
                 <circle cx="6" cy="18" r="2" fill="#f7f0f2"/><circle cx="18" cy="18" r="2" fill="#f7f0f2"/>
               </svg>
             </span>
-            <strong>Entregas en Barcelona</strong>
+            <span><strong>Entregas en Barcelona</strong><small style={{display:"block",fontWeight:400,lineHeight:1.4,marginTop:4}}>Envíos a España y Europa · consultar</small></span>
           </div>
           <a className="serviceHighlight serviceHighlight--whatsapp" href={whatsappUrl()} target="_blank" rel="noopener noreferrer">
             <span className="serviceHighlight__icon" aria-hidden="true">
@@ -84,7 +84,7 @@ export default function Home() {
                 <path d="M8.2 7.2c-.9.4-1.3 1.4-1 2.5.7 2.8 3.6 5.7 6.5 6.4 1 .3 2-.1 2.5-1l.4-.9-2.8-1.4-.9 1c-1.7-.7-2.9-2-3.7-3.6l1-1L8.9 6.9Z" fill="currentColor" stroke="none"/>
               </svg>
             </span>
-            <strong>Pedidos por WhatsApp</strong>
+            <span><strong>Pedidos por WhatsApp</strong><small style={{display:"block",fontWeight:400,lineHeight:1.4,marginTop:4}}>Desde cualquier lugar</small></span>
           </a>
         </div>
       </section>
