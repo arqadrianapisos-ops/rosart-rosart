@@ -335,3 +335,54 @@ body {
 .catalogActions .pAddBtn { display: block; width: 100%; text-align: center; padding: 10px 12px; font: inherit; font-size: 14px; font-weight: 600; min-height: 44px; }
 .catalogActions .catalogWhatsApp { background: #198754; border-color: #198754; color: white; text-decoration: none; }
 .catalogActions .pAddBtn:focus-visible { outline: 3px solid #7a3c3c; outline-offset: 3px; }
+
+/* Paleta Rosart: bordó, rosa empolvado y verde salvia */
+.catalogActions .pAddBtn {
+  background: #ead2d6;
+  color: #692f3b;
+  border-color: #d7b4bd;
+  transition: background .18s ease, box-shadow .18s ease;
+}
+.catalogActions .pAddBtn:hover { opacity: 1; background: #e2bdc5; }
+.catalogActions .catalogWhatsApp {
+  background: #e4eee6;
+  color: #285b40;
+  border-color: #b4cbb9;
+}
+.catalogActions .catalogWhatsApp:hover { background: #d7e7db; }
+.catalogActions .pAddBtn:disabled { opacity: .55; cursor: not-allowed; }
+.catalogActions .pAddBtn:focus-visible { outline-color: #843d49; }
+
+/* Precio destacado visible al entrar */
+.featuredOffer { background: #773c49; color: #fff; padding: 14px 20px; }
+.featuredOffer__inner {
+  max-width: 1180px; margin: 0 auto; display: grid;
+  grid-template-columns: 76px minmax(0, 1fr) auto auto;
+  align-items: center; gap: 20px;
+}
+.featuredOffer__photo { width: 76px; height: 96px; border-radius: 12px; object-fit: cover; background: #f4e9e9; border: 1px solid #dcb4be; }
+.featuredOffer__label { color: #f3d9df; font-size: 13px; font-weight: 700; }
+.featuredOffer__info h2 { font-family: Georgia, serif; font-size: clamp(24px, 3vw, 32px); margin: 0; line-height: 1.15; }
+.featuredOffer__subtitle { font-size: 14px; color: #f8e9eb; }
+.featuredOffer__price { font-family: Georgia, serif; font-size: clamp(26px, 4vw, 38px); white-space: nowrap; color: #fff0f2; }
+.featuredOffer__cta { background: #f2dce0; border: 1px solid #f2dce0; color: #692f3b; border-radius: 999px; padding: 10px 20px; font-weight: 700; text-align: center; text-decoration: none; }
+.featuredOffer__cta:hover { background: #fff0f2; text-decoration: none; }
+.featuredOffer__cta:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
+@media (max-width: 620px) {
+  .featuredOffer { padding: 12px 14px; }
+  .featuredOffer__inner { grid-template-columns: 65px minmax(0, 1fr) auto; gap: 8px 12px; }
+  .featuredOffer__photo { width: 65px; height: 82px; grid-row: span 2; }
+  .featuredOffer__info h2 { font-size: 22px; }
+  .featuredOffer__price { font-size: 23px; }
+  .featuredOffer__subtitle { display: none; }
+  .featuredOffer__cta { grid-column: 2 / -1; padding: 6px 12px; font-size: 14px; }
+}
+@media (max-width: 360px) {
+  .featuredOffer__inner { grid-template-columns: 54px minmax(0, 1fr) auto; gap: 8px; }
+  .featuredOffer__photo { width: 54px; height: 75px; }
+  .featuredOffer__info h2 { font-size: 19px; }
+  .featuredOffer__price { font-size: 20px; }
+}
+
+.hero__cta { background: #773c49; border-color: #773c49; color: #fff; }
+.whatsappBtn { background: #4b7f60; }
