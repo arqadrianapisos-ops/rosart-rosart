@@ -43,7 +43,7 @@ export default function Home() {
         <h2 className="sectionTitle">Quiénes somos</h2>
 
         <p className="about__text">
-          En <strong>Rosart Barcelona</strong> diseñamos regalos artesanales: rosas eternas, cajas de regalo y detalles para ocasiones especiales.
+          En <strong>Rosart Barcelona</strong> diseñamos regalos artesanales: rosas eternas, cajas de regalo y recuerdos para ocasiones especiales.
         </p>
 
         <p className="about__highlight">
@@ -55,7 +55,7 @@ export default function Home() {
         </p>
 
         <p className="about__text">
-          <strong>Regala amor</strong> con detalles hechos a mano y pensados para perdurar.
+          <strong>Regala amor</strong> con creaciones hechas a mano y pensadas para perdurar.
         </p>
 
         <div className="badges serviceHighlights">
