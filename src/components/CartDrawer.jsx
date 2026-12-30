@@ -5,14 +5,16 @@ import { formatEUR, lineTotal, whatsappUrl } from "../data/commerce.js"
 const shippingZones = [
   { id: "local", label: "Hasta 3 km", fee: 3, color: "#7bad79" },
   { id: "near", label: "Más de 3 y hasta 8 km", fee: 5, color: "#78a9cc" },
-  { id: "outside", label: "Más de 8 km · España y Europa", fee: null, color: "#d9a34d" },
+  { id: "outside", label: "Más de 8 km", fee: null, color: "#d9a34d" },
 ]
+
+const carrierZone = { id: "carrier", label: "Envíos a España y Europa", fee: null, color: "#b47d8c" }
 
 export default function CartDrawer({ open, onClose }) {
   const { items, incrementQty, decrementQty, removeFromCart, clearCart, total } = useCart()
 
   const [zoneId, setZoneId] = useState("")
-  const zone = shippingZones.find(z => z.id === zoneId)
+  const zone = [...shippingZones, carrierZone].find(z => z.id === zoneId)
   const fee = zone?.fee ?? null
   const estimatedTotal = fee === null ? null : Math.round((total + fee) * 100) / 100
 
@@ -90,7 +92,7 @@ export default function CartDrawer({ open, onClose }) {
 
               <p style={{fontSize:12,color:"#555",margin:"0 0 10px"}}>Todos los precios incluyen los impuestos aplicables. Los gastos de envío se calculan por separado.</p>
               <fieldset style={styles.shipping}>
-                <legend style={styles.shippingTitle}>Tarifas de entrega</legend>
+                <legend style={styles.shippingTitle}>Entregas locales · Barcelona</legend>
                 {shippingZones.map(z => (
                   <label key={z.id} style={styles.zoneRow}>
                     <input type="radio" name="rosart-shipping-zone" value={z.id} checked={zoneId === z.id}
@@ -100,7 +102,15 @@ export default function CartDrawer({ open, onClose }) {
                     <strong>{z.fee === null ? "Consultar" : formatEUR(z.fee)}</strong>
                   </label>
                 ))}
-                <small style={styles.shippingNote}>Distancia desde Carrer de Provença, 50, Barcelona. Para otros destinos de España y Europa, consultamos envío por Correos o transportista según código postal, peso y producto.</small>
+                <small style={styles.shippingNote}>Distancia desde Carrer de Provença, 50, Barcelona.</small>
+              </fieldset>
+              <fieldset style={styles.shipping}>
+                <legend style={styles.shippingTitle}>Envíos a España y Europa</legend>
+                <label style={styles.zoneRow}>
+                  <input type="radio" name="rosart-shipping-zone" value={carrierZone.id} checked={zoneId === carrierZone.id} onChange={() => setZoneId(carrierZone.id)} style={{accentColor:"#7a3c3c"}} />
+                  <span style={{flex:1}}>Correos o empresa de transporte</span><strong>Consultar</strong>
+                </label>
+                <small style={styles.shippingNote}>Envío a cargo del cliente. Confirmamos disponibilidad, precio y plazo según destino, código postal, peso y producto antes del pedido.</small>
               </fieldset>
 
               <div style={styles.totalRow} aria-live="polite">
