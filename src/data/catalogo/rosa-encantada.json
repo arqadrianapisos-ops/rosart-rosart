@@ -1,12 +1,13 @@
 {
   "name": "Rosa encantada un amor eterno",
   "category": "Cúpulas y campanas",
-  "description": "Rosa artesanal de satén en cúpula con luz LED y musgo.",
+  "description": "Inspirada en la rosa encantada del cuento La Bella y la Bestia, esta delicada rosa de satén está elaborada a mano y presentada en una cúpula de cristal con base de madera, musgo decorativo e iluminación LED.\n\nUn regalo lleno de magia y romanticismo que simboliza el amor eterno y conserva su belleza con el paso del tiempo.",
   "dimensions": "10 × 18 cm",
   "price": 9.9,
   "image": "/img/catalogo/rosa4.jpeg",
   "gallery": [
-    "/img/catalogo/rosa2.jpeg"
+    "/img/catalogo/rosa2.jpeg",
+    "/img/catalogo/rosa1.jpeg"
   ],
   "stock": 5,
   "madeToOrder": true,
