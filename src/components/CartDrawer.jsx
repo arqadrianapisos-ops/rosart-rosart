@@ -100,7 +100,7 @@ export default function CartDrawer({ open, onClose }) {
                     <strong>{z.fee === null ? "Consultar" : formatEUR(z.fee)}</strong>
                   </label>
                 ))}
-                <small style={styles.shippingNote}>Distancia desde nuestra dirección comercial. Elige la zona si la conoces; si no, te confirmamos el envío por WhatsApp.</small>
+                <small style={styles.shippingNote}>Distancia desde Carrer de Provença, 50, Barcelona. Elige la zona si la conoces; si no, te confirmamos el envío por WhatsApp.</small>
               </fieldset>
 
               <div style={styles.totalRow} aria-live="polite">
@@ -112,7 +112,7 @@ export default function CartDrawer({ open, onClose }) {
                 <strong>{estimatedTotal === null ? "Por confirmar" : formatEUR(estimatedTotal)}</strong>
               </div>
               <p style={{ fontSize: 13, margin: "8px 0 12px" }}>
-                Confirmamos disponibilidad, dirección de entrega, tarifa definitiva y forma de pago por WhatsApp. No se realizará ningún cobro aquí.
+                Confirmamos disponibilidad, dirección, horario de entrega, tarifa definitiva y forma de pago por WhatsApp. Preparación de productos personalizados: 48 h. Entregas urgentes: consultar disponibilidad. No se realizará ningún cobro aquí.
               </p>
 
               <div style={styles.actions}>
