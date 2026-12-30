@@ -1,0 +1,19 @@
+{
+  "name": "Encanto Natural – Souvenir floral",
+  "category": "Cúpulas y campanas",
+  "description": "Delicada rosa artesanal en tono marfil, presentada en una cúpula de cristal con base de madera, musgo y detalles florales decorativos.\n\nIdeal como regalo individual o como souvenir para invitados de bodas, bautizos, comuniones, cumpleaños y otras celebraciones.\n\nPersonalización: puedes elegir el color de la rosa y añadir nombres, fechas o dedicatorias. Consulta las opciones y precios especiales para pedidos de eventos.",
+  "dimensions": "diametro 6m altura 9cm",
+  "price": 17.5,
+  "salePrice": 16,
+  "image": "/img/catalogo/04_rosa_blanca_cupula_01.jpg",
+  "gallery": [
+    "/img/catalogo/e4-1-.jpeg",
+    "/img/catalogo/e5.jpeg",
+    "/img/catalogo/e1.jpeg",
+    "/img/catalogo/e3.jpeg"
+  ],
+  "stock": 5,
+  "madeToOrder": true,
+  "leadHours": 48,
+  "active": true
+}
