@@ -62,7 +62,7 @@ collections:
         field: { label: Fotografía, name: photo, widget: image }
       - { label: Unidades disponibles, name: stock, widget: number, value_type: int, min: 0, required: false }
       - { label: Preparación por encargo, name: madeToOrder, widget: boolean, default: true }
-      - { label: Plazo de preparación (horas), name: leadHours, widget: number, value_type: int, min: 0, required: false }
+      - { label: Plazo de preparación (horas), name: leadHours, widget: number, value_type: int, min: 0, default: 48, required: false }
       - label: Mostrar en la tienda
         name: active
         widget: boolean
