@@ -450,3 +450,21 @@ body {
 
 .hero__imageNote { position:absolute; bottom:10px; left:56px; padding:2px 6px; border-radius:4px; background:rgba(40,13,22,.60); color:#fff; font-size:11px; }
 @media (max-width:760px) { .hero__imageNote { left:18px; } }
+
+/* Movimiento delicado de la promoción, respetando la preferencia del usuario. */
+.featuredOffer__cta { position:relative; overflow:hidden; isolation:isolate; }
+@media (prefers-reduced-motion: no-preference) {
+  .featuredOffer__inner { animation: offerEntrance .7s ease-out both; }
+  .featuredOffer__cta::after {
+    content:""; position:absolute; inset:-30% auto -30% -55%; width:35%;
+    background:linear-gradient(90deg, transparent, rgba(255,255,255,.32), transparent);
+    transform:skewX(-22deg); pointer-events:none; 
+    animation:offerShine 1.25s ease-in-out 1s both;
+  }
+  .featuredOffer__cta { transition:transform .2s ease, box-shadow .2s ease,background .2s ease; }
+  .featuredOffer__cta:hover {transform:translateY(-2px);box-shadow:0 6px 16px #773c4930;}
+  .featuredOffer__photo {transition:transform .25s ease;}
+  .featuredOffer__photo:hover {transform:scale(1.05);}
+}
+@keyframes offerEntrance {from{opacity:0;transform:translateY(6px);}to{opacity:1;transform:translateY(0);}}
+@keyframes offerShine {from{left:-55%;}to{left:130%;}}
