@@ -32,8 +32,12 @@ export default function InfoCompra() {
         <div style={item}>
           <div style={title}>🚚 Envíos</div>
           <div>
-            Entregas en Barcelona y alrededores. Hasta 3 km: 3 €; más de 3 y hasta 8 km: 5 €; más de 8 km: consultar. Distancias desde Carrer de Provença, 50. Horario acordado por WhatsApp. Para otros destinos de España y Europa, consultar precio y plazo de envío por Correos o empresa de transporte, según producto y destino.
+            Entregas en Barcelona y alrededores. Hasta 3 km: 3 €; más de 3 y hasta 8 km: 5 €; más de 8 km: consultar. Distancias desde Carrer de Provença, 50. Horario acordado por WhatsApp.
           </div>
+        </div>
+        <div style={item}>
+          <div style={title}>Envíos a España y Europa</div>
+          <div>Por Correos o empresa de transporte, según destino y producto. Gastos de envío a cargo del cliente; tarifa y plazo previa consulta.</div>
         </div>
 
         <div style={item}>
