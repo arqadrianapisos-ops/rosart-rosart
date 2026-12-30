@@ -16,14 +16,14 @@ export default function Contact() {
         <div>
           <h3>Rosart Barcelona</h3>
           <p>Consulta sobre regalos, personalización, disponibilidad y entregas en Barcelona y alrededores.</p>
-          <a className="pAddBtn" href={whatsappUrl()} target="_blank" rel="noopener noreferrer">Contactar por WhatsApp</a>
+          <a className="pAddBtn contactWhatsApp" href={whatsappUrl()} target="_blank" rel="noopener noreferrer">Contactar por WhatsApp</a>
         </div>
         <form className="contact__form" onSubmit={handleSubmit}>
           <label htmlFor="contact-name">Nombre</label>
           <input id="contact-name" autoComplete="given-name" value={name} onChange={e => setName(e.target.value)} required />
           <label htmlFor="contact-message">Tu consulta</label>
           <textarea id="contact-message" value={message} onChange={e => setMessage(e.target.value)} rows={5} required />
-          <button className="pAddBtn" type="submit">Abrir consulta en WhatsApp</button>
+          <button className="pAddBtn contactWhatsApp" type="submit">Abrir consulta en WhatsApp</button>
           <small>Se abrirá WhatsApp con tu mensaje preparado. Puedes revisarlo antes de enviarlo.</small>
         </form>
       </div>
