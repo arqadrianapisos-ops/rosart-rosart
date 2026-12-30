@@ -1,14 +1,32 @@
-import { useState } from "react"
+import { useRef, useState } from "react"
+import { Link } from "react-router-dom"
 import { formatEUR, whatsappUrl } from "../data/commerce.js"
 
-export default function ProductCard({ product, onAdd, currentQty = 0 }) {
+export default function ProductCard({ product, onAdd, currentQty = 0, detail = false }) {
   const [selected, setSelected] = useState(0)
+  const dialogRef = useRef(null)
   const photos = product.photos
+  const currentPhoto = photos[selected] || product.image
   const canAdd = product.stock > currentQty
   return (
-    <article className="homeCard catalogCard">
-      <img className="homeCard__img catalogPhoto" src={photos[selected] || product.image}
-        alt={product.name + " · foto " + (selected + 1)} loading="lazy" />
+    <article className={"homeCard catalogCard" + (detail ? " catalogCard--detail" : "")}>
+      <button className="catalogPhotoButton" type="button" aria-label={"Ampliar foto de " + product.name}
+        onClick={() => dialogRef.current?.showModal()}>
+        <img className="homeCard__img catalogPhoto" src={currentPhoto}
+          alt={product.name + " · foto " + (selected + 1)} loading={detail ? "eager" : "lazy"} />
+        <span className="catalogZoomIcon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round">
+            <circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4M10.5 7.5v6M7.5 10.5h6"/>
+          </svg>
+        </span>
+      </button>
+      <dialog className="catalogLightbox" ref={dialogRef} aria-label={"Fotografía ampliada de " + product.name}
+        onClick={e => { if (e.target === e.currentTarget) dialogRef.current?.close() }}>
+        <div className="catalogLightbox__content">
+          <button type="button" className="catalogLightbox__close" aria-label="Cerrar foto ampliada" onClick={() => dialogRef.current?.close()}>×</button>
+          <img src={currentPhoto} alt={product.name + " · foto " + (selected + 1)} loading="lazy" />
+        </div>
+      </dialog>
       {photos.length > 1 && (
         <div className="catalogThumbs" aria-label="Fotografías del producto">
           {photos.map((photo, index) => (
@@ -21,7 +39,11 @@ export default function ProductCard({ product, onAdd, currentQty = 0 }) {
       )}
       <div className="homeCard__body">
         <small>{product.category}</small>
-        <h3 className="homeCard__title">{product.name}</h3>
+        {detail ? (
+          <h1 className="homeCard__title">{product.name}</h1>
+        ) : (
+          <h3 className="homeCard__title"><Link to={"/productos?destacado=" + encodeURIComponent(product.id)}>{product.name}</Link></h3>
+        )}
         <p className="homeCard__text">{product.description}</p>
         {product.dimensions && <p className="catalogDetails">Medidas: {product.dimensions}</p>}
         <p className="catalogDetails">
