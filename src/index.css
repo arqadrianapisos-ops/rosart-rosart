@@ -439,3 +439,16 @@ body {
   .catalogCard--detail .catalogThumbs { width: 100%; }
   .catalogCard--detail .catalogActions { max-width: none; }
 }
+
+/* Información legal */
+.legalFooter {text-align:center; padding: 24px 18px 34px; background:#f7f0f2; color:#783e49; }
+.legalFooter p { margin: 0 0 12px; }
+.legalFooter nav {display:flex; flex-wrap:wrap; gap: 8px 20px; justify-content:center; font-size:14px;}
+.legalFooter a:hover,.legalPage a:hover {text-decoration:underline;}
+.legalPage {max-width: 860px; padding:40px 22px 65px; margin:auto; color:#4c3439; line-height:1.75;}
+.legalPage h2 {font: bold 23px Georgia,serif; color:#7a3c3c; margin-top:28px;}
+.legalPage a {color:#783e49; text-decoration:underline;}
+.legalPage dd {margin:0 0 12px; overflow-wrap:anywhere;}
+.legalPage dt {font-weight:700;}
+.legalDraft {background:#fff5da; padding:12px; border-radius:8px;}
+.legalForm {background:#f7f0f2; padding:15px 20px; border-radius:12px;}
