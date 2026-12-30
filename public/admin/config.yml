@@ -50,6 +50,17 @@ collections:
         min: 0.01
         step: 0.01
         required: false
+      - label: Destacar en portada
+        name: featured
+        widget: boolean
+        default: false
+        required: false
+        hint: "Activa solo un producto a la vez. Desactiva el anterior al cambiar la promoción."
+      - label: Nombre breve para la portada
+        name: featuredTitle
+        widget: string
+        required: false
+        hint: "Opcional. Si está vacío, se mostrará el nombre del producto."
       - label: Fotografía principal real
         name: image
         widget: image
