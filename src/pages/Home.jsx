@@ -1,9 +1,27 @@
 
 import { Link } from "react-router-dom"
+import { findProduct } from "../data/catalogo.js"
+import { formatEUR } from "../data/commerce.js"
 
 export default function Home() {
+  const featured = findProduct("rosa-encantada")
   return (
     <>
+      {featured && featured.stock > 0 && (
+        <aside className="featuredOffer" aria-label="Producto destacado">
+          <div className="featuredOffer__inner">
+            <img className="featuredOffer__photo" src={featured.image} alt="Rosa Encantada en cúpula de cristal" />
+            <div className="featuredOffer__info">
+              <span className="featuredOffer__label">Precio especial</span>
+              <h2>Rosa Encantada</h2>
+              <span className="featuredOffer__subtitle">Un detalle de amor que perdura.</span>
+            </div>
+            <strong className="featuredOffer__price">{formatEUR(featured.price)}</strong>
+            <Link className="featuredOffer__cta" to={"/productos?destacado=" + encodeURIComponent(featured.id)}>Ver producto</Link>
+          </div>
+        </aside>
+      )}
+
       {/* HERO */}
       <section className="hero">
         <div className="hero__overlay">
