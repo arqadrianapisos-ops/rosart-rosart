@@ -88,6 +88,7 @@ export default function CartDrawer({ open, onClose }) {
                 <strong>{formatEUR(total)}</strong>
               </div>
 
+              <p style={{fontSize:12,color:"#555",margin:"0 0 10px"}}>Todos los precios incluyen los impuestos aplicables. Los gastos de envío se calculan por separado.</p>
               <fieldset style={styles.shipping}>
                 <legend style={styles.shippingTitle}>Tarifas de entrega</legend>
                 {shippingZones.map(z => (
