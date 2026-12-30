@@ -32,7 +32,7 @@ export default function InfoCompra() {
         <div style={item}>
           <div style={title}>🚚 Envíos</div>
           <div>
-            Entregas en Barcelona y alrededores. Hasta 3 km: 3 €; más de 3 y hasta 8 km: 5 €; más de 8 km: consultar. Distancias desde Carrer de Provença, 50. Horario acordado por WhatsApp.
+            Entregas en Barcelona y alrededores. Hasta 3 km: 3 €; más de 3 y hasta 8 km: 5 €; más de 8 km: consultar. Distancias orientativas desde nuestra ubicación, cerca de la estación de Barcelona Sants. Tarifa y horario se confirman por WhatsApp.
           </div>
         </div>
         <div style={item}>
