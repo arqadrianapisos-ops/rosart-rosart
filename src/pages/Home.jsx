@@ -36,9 +36,6 @@ export default function Home() {
             Ver catálogo
           </Link>
         </div>
-        <div className="hero__visual">
-          <img className="hero__photo" src="/img/catalogo/d8.jpeg" alt="Pasión Roja, caja de rosas de satén elaborada por Rosart" fetchPriority="high" />
-        </div>
       </section>
 
       {/* QUIÉNES SOMOS */}
