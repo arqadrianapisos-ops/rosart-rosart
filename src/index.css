@@ -327,3 +327,11 @@ body {
   .catalogPhoto { height: 280px; }
   .sectionTitle { font-size: 34px; }
 }
+
+/* Acciones y lectura de fichas de catálogo */
+.catalogCard .homeCard__text { white-space: pre-line; overflow-wrap: anywhere; }
+.catalogCard .homeCard__footer { flex-direction: column; align-items: stretch; margin-top: 12px; }
+.catalogActions { display: grid; gap: 8px; width: 100%; }
+.catalogActions .pAddBtn { display: block; width: 100%; text-align: center; padding: 10px 12px; font: inherit; font-size: 14px; font-weight: 600; min-height: 44px; }
+.catalogActions .catalogWhatsApp { background: #198754; border-color: #198754; color: white; text-decoration: none; }
+.catalogActions .pAddBtn:focus-visible { outline: 3px solid #7a3c3c; outline-offset: 3px; }
