@@ -19,6 +19,8 @@ export const products = Object.entries(fichas).flatMap(([path, p]) => {
     dimensions: p.dimensions || "",
     price: sale ? cents(p.salePrice) : regularPrice,
     regularPrice,
+    featured: p.featured === true,
+    featuredTitle: typeof p.featuredTitle === "string" ? p.featuredTitle.trim() : "",
     image: p.image,
     photos: [...new Set([p.image, ...gallery])],
     stock: Number.isInteger(p.stock) && p.stock >= 0 ? p.stock : 0,
