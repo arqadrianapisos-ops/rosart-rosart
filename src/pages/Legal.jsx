@@ -5,8 +5,8 @@ import { whatsappUrl } from "../data/commerce.js"
 const business = {
   legalName: "[Titular fiscal pendiente de confirmar]",
   nif: "[NIF/CIF pendiente]",
-  address: "[Dirección comercial pendiente]",
-  email: "[Correo comercial pendiente]",
+  address: "Provenza 50, Barcelona, España",
+  email: "rosart.store26@gmail.com",
   registry: "[Datos de registro o autorización, si corresponde]",
 }
 const contactLink = <a href={whatsappUrl()} target="_blank" rel="noopener noreferrer">WhatsApp de Rosart</a>
