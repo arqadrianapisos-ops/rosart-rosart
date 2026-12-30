@@ -102,7 +102,7 @@ export default function CartDrawer({ open, onClose }) {
                     <strong>{z.fee === null ? "Consultar" : formatEUR(z.fee)}</strong>
                   </label>
                 ))}
-                <small style={styles.shippingNote}>Distancia desde Carrer de Provença, 50, Barcelona.</small>
+                <small style={styles.shippingNote}>Distancias orientativas desde nuestra zona de referencia, cerca de la estación de Barcelona Sants. Confirmamos la tarifa según la dirección de entrega.</small>
               </fieldset>
               <fieldset style={styles.shipping}>
                 <legend style={styles.shippingTitle}>Envíos a España y Europa</legend>
